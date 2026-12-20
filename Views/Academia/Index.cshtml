@@ -10,14 +10,25 @@
 <title>Gestión académica · AURA</title>
 <link rel="stylesheet" href="~/Content/aura.css"/><link rel="stylesheet" href="~/Content/panel.css"/><link rel="stylesheet" href="~/Content/admin.css"/>
 </head><body class="campus gestion">
-<aside><a class="identidad" href="~/admin"><img src="~/Content/logo.png" alt="Instituto Argentina"/> AURA</a>
-<nav aria-label="Gestión"><a href="~/admin">Panel principal</a>
+<aside>
+    <a class="identidad" href="~/admin"><img src="~/Content/logo.png" alt="Instituto Argentina" /> AURA</a>
+    <nav aria-label="Administración">
+    @foreach (var item in AURA.Entidades.Administracion.Secciones)
+    {
+        <a href="@(item.Key == "inicio" ? Url.Content("~/admin") : Url.Content("~/admin/") + item.Key)">@item.Value</a>
+    }
+        <a class="actual" href="~/academia">Gestión académica y cuentas</a>
+        <a href="~/fut"><span>◈</span> Solicitudes FUT</a>
+    </nav>
+    <form method="post" action="~/cuenta/salir">@Html.AntiForgeryToken()<button>Cerrar sesión</button></form>
+</aside>
+<main><header><div><small>IESTP Argentina</small><strong>Administración académica</strong></div>
+<a class="buzon" href="~/admin/reportes">Bandeja de reportes →</a></header>
+<nav class="modulos" aria-label="Módulos de gestión académica">
 @foreach(var item in AURA.Presentacion.Models.Academia.Modulos){
- <a class="@(item==m?"actual":"")" href="@(Url.Content("~/academia?modulo=") + item)">@(item=="auditoria"?"Auditoría":item=="matriculas"?"Matrículas":char.ToUpper(item[0])+item.Substring(1))</a>
+ <a class="@(item==m?"elegida":"")" href="@(Url.Content("~/academia?modulo=") + item)">@(item=="auditoria"?"Auditoría":item=="matriculas"?"Matrículas":char.ToUpper(item[0])+item.Substring(1))</a>
 }
-<a href="~/admin/programas">Programas</a><a href="~/admin/unidades">Unidades</a></nav>
-<form method="post" action="~/cuenta/salir">@Html.AntiForgeryToken()<button>Cerrar sesión</button></form></aside>
-<main><header>Administración académica</header>
+</nav>
 <h1>@(m=="auditoria"?"Auditoría":m=="matriculas"?"Matrículas":char.ToUpper(m[0])+m.Substring(1))</h1>
 @if(Model.Mensaje!=null){<p role="status" class="aviso">@Model.Mensaje</p>}
 @if(Model.Codigo!=null){
