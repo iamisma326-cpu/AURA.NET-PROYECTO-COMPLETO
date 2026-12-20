@@ -1,4 +1,4 @@
-﻿.gestion aside{overflow-y:auto;padding-top:1rem}
+.gestion aside{overflow-y:auto;padding-top:1rem}
 .gestion aside nav{gap:.25rem;margin-top:.8rem}
 .gestion aside nav a{padding:.65rem .85rem}
 .gestion .modulos{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.2rem}
@@ -25,6 +25,9 @@
 .gestion form[action="/admin/guardar"] label{display:grid;gap:.4rem;min-width:0}
 .gestion form[action="/admin/guardar"] :is(input,select,button){box-sizing:border-box;width:100%;min-width:0;min-height:44px;font:inherit;border:1px solid #35637a;border-radius:.5rem;padding:.55rem}
 .gestion :focus-visible{outline:3px solid #ad5700;outline-offset:3px}
+.academia label.confirmar{display:flex;align-items:center;gap:.6rem;grid-column:1/-1;font-weight:600;cursor:pointer}
+.academia label.confirmar input[type=checkbox]{width:1.15rem;height:1.15rem;min-height:0;padding:0;margin:0;flex:0 0 auto;accent-color:#006968}
+.academia label.confirmar+button{grid-column:1/-1}
 .academia{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));align-items:end;margin:1rem 0}
 .academia label{display:grid;gap:.4rem;min-width:0}
 .academia :is(input:not([type=checkbox]),select,button){width:100%;box-sizing:border-box;min-height:44px;padding:.55rem;font:inherit;border:1px solid #35637a;border-radius:.5rem}

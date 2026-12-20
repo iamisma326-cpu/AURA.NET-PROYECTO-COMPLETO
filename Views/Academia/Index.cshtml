@@ -1,4 +1,4 @@
-﻿@model AURA.Presentacion.Models.Academia
+@model AURA.Presentacion.Models.Academia
 @using System.Linq
 @{
  var m=Model.Modulo;
@@ -65,7 +65,7 @@ else {
  <label>Código de @campo<input type="number" min="1" name="@campo"/></label>
  }
 }
-<label><input type="checkbox" name="confirmar" value="true" required/> Confirmo la operación</label><button>Guardar</button>
+<label class="confirmar"><input type="checkbox" name="confirmar" value="true" required/> Confirmo la operación</label><button>Guardar</button>
 </form></section>
 }
 <form class="buscar" method="post" action="~/academia/buscar">@Html.AntiForgeryToken()
