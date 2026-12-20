@@ -1,0 +1,163 @@
+﻿@using System.Linq
+@using AURA.Negocio
+@model AURA.Negocio.PanelAlumno
+@{
+    var es = System.Globalization.CultureInfo.GetCultureInfo("es-PE");
+    var inicio = Model.Seccion == "inicio";
+    var historial = Model.Seccion == "asistencias";
+    var curso = Model.Curso;
+    var titulo = inicio ? "Mi panel" : historial ? "Mis asistencias" : "Mis cursos";
+    var total = Model.Resumen;
+    var baseCurso = Url.Content("~/alumno/") + Model.Seccion + "/" + (curso == null ? "" : curso.GrupoId.ToString());
+}
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@titulo · AURA</title>
+    <link rel="stylesheet" href="~/Content/aura.css" /><link rel="stylesheet" href="~/Content/panel.css" />
+    <link rel="stylesheet" href="~/Content/alumno.css" /><script defer src="~/Scripts/alumno.js"></script>
+</head>
+<body class="campus alumno">
+<aside>
+    <a class="identidad" href="~/alumno"><img src="~/Content/logo.png" alt="Instituto Argentina" /> AURA</a>
+    <nav aria-label="Área del estudiante">
+        <a href="~/alumno" class="@(inicio ? "actual" : "")"><span>◫</span> Mi panel</a>
+        <a href="~/alumno/cursos" class="@(Model.Seccion == "cursos" ? "actual" : "")"><span>▤</span> Mis cursos</a>
+        <a href="~/alumno/asistencias" class="@(historial ? "actual" : "")"><span>✓</span> Mis asistencias</a>
+        <a href="~/fut"><span>◈</span> Mis solicitudes FUT</a>
+    </nav>
+    <form method="post" action="~/cuenta/salir">@Html.AntiForgeryToken()<button>Cerrar sesión</button></form>
+</aside>
+<main>
+    <header><div><small>Portal del estudiante · IESTP Argentina</small><strong>@Model.Nombre</strong></div>
+    <div class="reloj">Lima · @Model.Hoy.ToString("ddd d MMM yyyy", es)</div></header>
+    @if (System.Configuration.ConfigurationManager.AppSettings["AuraProduccion"] != "1" || System.Environment.GetEnvironmentVariable("AURA_DATOS_REALES") != "1")
+    {
+        <div class="aviso">Entorno local · Datos de demostración</div>
+    }
+    <h1>@titulo</h1>
+    @if (!Model.Cursos.Any())
+    {
+        <p class="vacio">No tienes cursos con matrícula activa disponibles.</p>
+    }
+    else
+    {
+        if (curso != null)
+        {
+            <nav class="migas"><a href="@(Url.Content("~/alumno/") + Model.Seccion)">Volver al listado</a></nav>
+            <section class="detalle">
+                <small>@curso.Programa · @curso.Periodo · Grupo @curso.Grupo</small>
+                <h2>@curso.Unidad</h2><p>Docente · @curso.Docente</p>
+                <a href="@(Url.Content("~/alumno/") + (historial ? "cursos" : "asistencias") + "/" + curso.GrupoId)">@(historial ? "Ver calendario" : "Ver mis asistencias") →</a>
+            </section>
+            <nav class="selector" aria-label="Semana académica">
+                <a class="@(!Model.Semana.HasValue ? "elegida" : "")" href="@baseCurso">Periodo</a>
+                @for (int i=1; i<=15; i++)
+                {
+                    <a class="@(Model.Semana == i ? "elegida" : "")" href="@(baseCurso + "/" + i)" aria-label="Semana @i">@i</a>
+                }
+            </nav>
+        }
+        if (inicio || historial)
+        {
+            <h2>@(Model.Semana.HasValue ? "Semana " + Model.Semana : "Resumen de asistencias")</h2>
+            <section class="metricas" aria-label="Marcas personales">
+                @for (int i=0; i<6; i++)
+                {
+                    <article>@Totales.Etiquetas[i]<strong>@total.Cantidades[i]</strong></article>
+                }
+            </section>
+            <p class="nota">@total.Evaluadas marcas evaluadas · Las sesiones sin registrar y los pendientes históricos no cuentan como faltas.</p>
+        }
+        if (curso == null)
+        {
+            <h2>Unidades didácticas</h2>
+            <section class="rejilla">
+            @foreach (var g in Model.Cursos)
+            {
+                var t = g.Resumen;
+                <article class="ficha curso">
+                    <small>@g.Periodo · Grupo @g.Grupo</small>
+                    <strong>@g.Unidad</strong><span>@g.Programa</span>
+                    <span>Docente · @g.Docente</span>
+                    <span>@g.Clases.Count sesiones programadas</span>
+                    <div class="riesgo @(t.Inasistencia >= 25 ? "alerta" : "")">
+                        Inasistencia · @(t.Inasistencia.HasValue ? t.Inasistencia.Value.ToString("0.##",es) + " % · " + t.Riesgo : "Sin datos")
+                    </div>
+                    <div class="enlaces"><a href="@(Url.Content("~/alumno/cursos/")+g.GrupoId)">Calendario</a>
+                    <a href="@(Url.Content("~/alumno/asistencias/")+g.GrupoId)">Mis asistencias →</a></div>
+                </article>
+            }
+            </section>
+        }
+        else if (!historial && !Model.Semana.HasValue)
+        {
+            <h2>Calendario · 15 semanas</h2>
+            <div class="rejilla semanas">
+            @for (int n=1; n<=15; n++)
+            {
+                var desde=curso.Inicio.AddDays(7*(n-1));
+                var cantidad=curso.Clases.Count(s=>s.Semana==n);
+                <a class="ficha @(cantidad>0 ? "programada" : "")" href="@(baseCurso+"/"+n)">
+                    <strong>Semana @n</strong><span>@desde.ToString("dd MMM",es) – @desde.AddDays(6).ToString("dd MMM",es)</span>
+                    <small>@(cantidad==0 ? "Sin sesiones" : cantidad==1 ? "1 sesión" : cantidad+" sesiones")</small>
+                </a>
+            }
+            </div>
+        }
+        if (curso != null && (historial || Model.Semana.HasValue))
+        {
+            if (historial)
+            {
+                <div class="riesgo @(total.Inasistencia >= 25 ? "alerta" : "")">
+                    <strong>Inasistencia · @(total.Inasistencia.HasValue ? total.Inasistencia.Value.ToString("0.##",es)+" %" : "Sin datos")</strong>
+                    @if (total.Inasistencia.HasValue) { <span>@total.Riesgo · Faltas equivalentes: @total.FaltasEquivalentes</span> }
+                </div>
+            }
+            <h2>@(historial ? "Historial individual" : "Sesiones · Semana " + Model.Semana)</h2>
+            if (!Model.Clases.Any()) { <p class="vacio">Sin sesiones programadas en este intervalo.</p> }
+            else
+            {
+                <div class="historia">
+                <table aria-label="Sesiones personales">
+                    <thead><tr><th>Semana</th><th>Fecha</th><th>Horario</th><th>Tema</th>@if (historial) { <th>Estado</th> }</tr></thead>
+                    <tbody>
+                    @foreach (var s in Model.Clases)
+                    {
+                        <tr>
+                            <td data-label="Semana">@s.Semana</td>
+                            <td data-label="Fecha">@s.Fecha.ToString("dd/MM/yyyy") @if (s.Fecha==Model.Hoy) { <b>HOY</b> }</td>
+                            <td data-label="Horario">@s.Horario</td><td data-label="Tema">@s.Tema</td>
+                            @if (historial)
+                            {
+                                <td data-label="Estado"><span class="marca tipo-@Totales.Indice(s.Estado)">@s.Etiqueta</span>
+                                @if (s.Estado=="F")
+                                {
+                                    var solicitudes=ViewBag.Solicitudes as System.Collections.Generic.List<AURA.Datos.FichaFut>;
+                                    var activa=solicitudes.FirstOrDefault(x=>x.SesionId==s.SesionId && x.Valida && x.Estado!="Rechazada");
+                                    if(activa==null){<a href="@(Url.Content("~/fut/nueva/") + s.SesionId)">Solicitar justificación</a>}
+                                    else {<a href="~/fut">FUT · @activa.Estado</a>}
+                                }
+                                </td>
+                            }
+                        </tr>
+                    }
+                    </tbody>
+                </table>
+                </div>
+            }
+        }
+        if (inicio || historial)
+        {
+            <details class="tarjeta"><summary>¿Cómo se calcula mi riesgo?</summary>
+                <p>En cada unidad se suma una falta por cada tres tardanzas completas del intervalo. Se divide el total de faltas equivalentes entre las marcas evaluadas. Una falta justificada cuenta como evaluada y no suma faltas.</p>
+                <p>La alerta preventiva comienza en 25 % y el riesgo de desaprobación en 30 %. El panel muestra el periodo completo por curso. Al filtrar una semana se recalcula solo ese intervalo.</p>
+            </details>
+        }
+    }
+</main>
+<div id="cargando" hidden role="status">Cargando…</div>
+</body></html>
+
+

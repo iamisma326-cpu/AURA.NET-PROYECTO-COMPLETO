@@ -1,0 +1,159 @@
+﻿@using System.Linq
+@using AURA.Negocio
+@model AURA.Negocio.Reporte
+@{
+    var raiz = Url.Content("~/docente/reportes");
+    var ruta = Model.Curso == null ? raiz : raiz + "/" + Model.Curso.Id;
+    var es = System.Globalization.CultureInfo.GetCultureInfo("es-PE");
+}
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Reportes y estadísticas · AURA</title>
+    <link rel="stylesheet" href="~/Content/aura.css" />
+    <link rel="stylesheet" href="~/Content/panel.css" />
+    <link rel="stylesheet" href="~/Content/reportes.css" />
+</head>
+<body class="campus informes">
+<aside>
+    <a class="identidad" href="~/docente/dashboard"><img src="~/Content/logo.png" alt="Instituto Argentina" /> AURA</a>
+    <nav aria-label="Área docente">
+        <a href="~/docente/dashboard"><span>◫</span> Dashboard</a>
+        <a class="actual" href="@raiz"><span>▥</span> Reportes y estadísticas</a>
+        <a href="~/docente/unidades"><span>▤</span> Mis unidades</a>
+        <a href="~/fut"><span>◈</span> Alertas académicas</a>
+    </nav>
+    <form method="post" action="~/cuenta/salir">@Html.AntiForgeryToken()<button>Cerrar sesión</button></form>
+</aside>
+<main>
+    <header><div><small>Portal docente · IESTP Argentina</small><strong>@Model.Agenda.Nombre</strong></div>
+    <div class="reloj">Lima · @Model.Agenda.Hoy.ToString("ddd d MMM yyyy", es)</div></header>
+    @if (System.Configuration.ConfigurationManager.AppSettings["AuraProduccion"] != "1" || System.Environment.GetEnvironmentVariable("AURA_DATOS_REALES") != "1")
+    {
+        <div class="aviso">Entorno local · Datos de demostración</div>
+    }
+    <h1>Reportes y estadísticas</h1>
+    @if (Model.Curso == null)
+    {
+        <h2>Mis cursos</h2>
+        if (Model.Agenda.Cursos.Count == 0) { <p class="vacio">Sin grupos asignados.</p> }
+        <div class="rejilla">
+        @foreach (var g in Model.Agenda.Cursos)
+        {
+            <a class="ficha curso" href="@(raiz + "/" + g.Id)">
+                <small>@g.Periodo · Grupo @g.Grupo</small><strong>@g.Nombre</strong>
+                <span>@g.Programa</span><b>Ver consolidado →</b>
+            </a>
+        }
+        </div>
+    }
+    else
+    {
+        var total = Model.Total;
+        var cantidad = total.Cantidades.Sum();
+        var alertas = Model.Activas.Count(f => f.Total.Inasistencia >= 25);
+        var acuse = TempData["Recepcion"] as string;
+        if (acuse != null) { <p role="status" class="detalle">@acuse</p> }
+        <nav class="migas"><a href="@raiz">Mis cursos</a> @Model.Curso.Nombre · @Model.Curso.Grupo · @Model.Curso.Periodo</nav>
+        <nav class="selector" aria-label="Semana académica">
+            <a href="@ruta" class="@(Model.Semana == 0 ? "elegida" : "")">15 semanas</a>
+            @for (int n=1; n<=15; n++)
+            {
+                <a href="@(ruta + "/" + n)" class="@(Model.Semana == n ? "elegida" : "")" aria-label="Semana @n">@n</a>
+            }
+        </nav>
+        <section class="detalle">
+            <small>@Model.Inicio.ToString("dd MMM yyyy", es) – @Model.Fin.ToString("dd MMM yyyy", es)</small>
+            <h2>@(Model.Semana == 0 ? "Consolidado de 15 semanas" : "Semana " + Model.Semana)</h2>
+            <p>@Model.Activas.Count() estudiantes activos · @Model.Sesiones.Count sesiones · @total.Evaluadas marcas evaluadas</p>
+            <div class="opciones"><a href="#estudiantes">Ver estudiantes</a>
+            @if (Model.Semana != 0)
+            {
+                <form method="post" action="@Request.Path">
+                    @Html.AntiForgeryToken()
+                    <button name="accion" value="excel">Descargar Excel semanal ↓</button>
+                </form>
+                <form method="post" action="@Request.Path">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="solicitud" value="@ViewBag.Solicitud" />
+                    <button name="accion" value="enviar">Mandar reporte</button>
+                </form>
+            }
+            else { <small>Selecciona una semana para descargar Excel o mandar el reporte.</small> }
+            </div>
+        </section>
+        if (Model.Semana > 0) { <p class="tarjeta">Administración recibirá el resumen semanal y los nombres de estudiantes con alerta. Un envío idéntico conserva el mismo número de recepción.</p> }
+        if (Model.Sesiones.Count == 0) { <p class="vacio">Sin sesiones programadas esta semana.</p> }
+        <section class="graficos">
+            <article>
+                <h2>Distribución de marcas</h2>
+                @for (int i=0;i<6;i++)
+                {
+                    var valor = total.Cantidades[i];
+                    <div class="barra-dato">
+                        <span>@Totales.Etiquetas[i]</span><progress value="@valor" max="@(cantidad == 0 ? 1 : cantidad)"></progress>
+                        <b>@valor</b><span>@(cantidad == 0 ? "—" : (100m*valor/cantidad).ToString("0.#",es) + " %")</span>
+                    </div>
+                }
+                <small>Sobre @cantidad combinaciones de estudiante activo y sesión programada.</small>
+            </article>
+            <article>
+                <h2>Riesgo académico</h2>
+                <strong class="numero">@(total.Evaluadas == 0 ? "Sin datos" : alertas.ToString())</strong>
+                <p>Estudiantes activos con al menos 25 % de inasistencia.</p>
+                <p>Desde 25 % se activa la alerta preventiva. Desde 30 % hay riesgo de desaprobación.</p>
+            </article>
+        </section>
+        <p class="tarjeta">Inasistencia = (faltas + un equivalente por cada tres tardanzas) ÷ marcas evaluadas. Las justificadas cuentan como evaluadas, sin sumar faltas. Se excluyen los pendientes históricos y las sesiones sin registrar.</p>
+        if (Model.Semana == 0)
+        {
+            <details class="bloque"><summary>Desglose de las 15 semanas</summary>
+            <div class="desborde"><table><thead><tr><th>Semana</th>@foreach (var nombre in Totales.Etiquetas) { <th>@nombre</th> }</tr></thead><tbody>
+            @for (int n=1;n<=15;n++)
+            {
+                var corte = Model.DeSemana(n);
+                <tr><td><a href="@(ruta+"/"+n)">Semana @n</a></td>@foreach (var valor in corte.Cantidades) { <td>@valor</td> }</tr>
+            }
+            </tbody></table></div></details>
+        }
+        <section class="bloque" id="estudiantes">
+            <h2>Estudiantes</h2>
+            <p>Las matrículas inactivas conservan su historial y se excluyen de indicadores, alertas y exportación.</p>
+            <form method="post" action="@(Request.Path + "#estudiantes")" class="buscar" autocomplete="off">
+                @Html.AntiForgeryToken()
+                <label for="consulta">Nombre, apellido o DNI completo</label>
+                <input type="search" name="buscar" id="consulta" maxlength="120" value="@(Model.Resultados.Any() ? Model.Buscar : null)" />
+                <button>Buscar</button><a href="@(Request.Path + "#estudiantes")">Limpiar</a>
+            </form>
+            @if (!Model.Resultados.Any()) { <p role="status">Sin coincidencias en este grupo.</p> }
+            @foreach (var f in Model.Resultados)
+            {
+                var t = f.Total;
+                <details class="estudiante">
+                    <summary><b>@f.Nombre</b> · @(f.Activa ? "Activa" : "Inactiva")
+                        <span class="@(f.Activa && t.Inasistencia >= 25 ? "alerta" : "")">@(f.Activa ? t.Riesgo : "Solo historial")</span>
+                        @if (f.Activa && t.Inasistencia.HasValue) { <strong>@t.Inasistencia.Value.ToString("0.##",es) % de inasistencia</strong> }
+                    </summary>
+                    <p>DNI · @(f.Dni ?? "Sin registrar")</p>
+                    <div class="conteos">@for (int i=0;i<6;i++) { <span>@Totales.Etiquetas[i] <b>@t.Cantidades[i]</b></span> }</div>
+                    <p>Faltas equivalentes · @t.FaltasEquivalentes</p>
+                    @if (Model.Sesiones.Count > 0)
+                    {
+                        <div class="desborde"><table><thead><tr><th>Semana</th><th>Fecha</th><th>Horario</th><th>Estado</th></tr></thead><tbody>
+                        @for (int i=0;i<Model.Sesiones.Count;i++)
+                        {
+                            var c = Model.Sesiones[i];
+                            <tr><td>@c.Semana</td><td>@c.Fecha.ToString("dd/MM/yyyy")</td><td>@c.Horario</td><td>@Totales.Etiquetas[Totales.Indice(f.Estados[i])]</td></tr>
+                        }
+                        </tbody></table></div>
+                    }
+                </details>
+            }
+        </section>
+    }
+</main>
+</body></html>
+
+
+

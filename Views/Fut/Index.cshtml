@@ -1,0 +1,79 @@
+﻿@model System.Collections.Generic.List<AURA.Datos.FichaFut>
+@{
+    Layout=null;
+    string rol=ViewBag.Rol;
+    var alumno=rol=="Estudiante";
+    var admin=rol=="Administrador";
+    var docente=rol=="Docente";
+    var panel=alumno?Url.Content("~/alumno"):admin?Url.Content("~/admin"):Url.Content("~/docente/dashboard");
+    var titulo=alumno?"Mis solicitudes FUT":admin?"Solicitudes FUT":"Alertas académicas";
+    var falta=ViewBag.Falta as AURA.Datos.FaltaFut;
+    bool requerido=ViewBag.Obligatorio;
+}
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>@titulo · AURA</title>
+<link rel="stylesheet" href="~/Content/aura.css"/><link rel="stylesheet" href="~/Content/panel.css"/><link rel="stylesheet" href="~/Content/fut.css"/>
+<script defer src="~/Scripts/fut.js"></script></head>
+<body class="campus">
+<aside>
+<a class="identidad" href="@panel"><img src="~/Content/logo.png" alt="Instituto Argentina"/> AURA</a>
+<nav><a href="@panel">◫ Mi panel</a>
+<a href="@(alumno?Url.Content("~/alumno/asistencias"):admin?Url.Content("~/admin/reportes"):Url.Content("~/docente/reportes"))">@(alumno?"Mis asistencias":"Reportes")</a>
+<a class="actual" href="~/fut">◈ @titulo</a></nav>
+<form method="post" action="~/cuenta/salir">@Html.AntiForgeryToken()<button>Cerrar sesión</button></form>
+</aside>
+<main>
+<header><div><small>IESTP Argentina · @rol</small><strong>Justificación de faltas</strong></div></header>
+<h1>@titulo</h1>
+@if(TempData["Fut"]!=null){<p role="status">@TempData["Fut"]</p>}
+@if(ViewBag.Error!=null){<p role="alert">@ViewBag.Error</p>}
+@if(falta!=null){
+<article>
+<small>F · Falta</small><h2>@falta.Unidad</h2>
+<p>@falta.Fecha.ToString("dd/MM/yyyy") · @falta.Inicio.ToString(@"hh\:mm") – @falta.Fin.ToString(@"hh\:mm")</p>
+<form method="post" action="@(Url.Content("~/fut/enviar/") + falta.SesionId)" enctype="multipart/form-data">
+@Html.AntiForgeryToken()
+<input type="hidden" name="clave" value="@Guid.NewGuid()" />
+<input type="hidden" name="marca" value="@Convert.ToBase64String(falta.Marca)" />
+<label>Motivo<textarea name="texto" required maxlength="1000">@ViewBag.Texto</textarea></label>
+<label>Justificante @(requerido?"obligatorio":"opcional") · PNG hasta 2 MiB y 3000 × 3000 px
+<input type="file" name="archivo" accept=".png" required="@requerido"/></label>
+<button>Enviar solicitud</button>
+</form></article>
+}
+@if(Model.Count==0 && falta==null){<article>@(docente?"Sin alertas académicas.":"Sin solicitudes registradas.")</article>}
+@foreach(var f in Model){
+<article>
+<div class="fila"><small>FUT #@f.Id · @f.Grupo</small><b class="pill @f.Estado">@(f.Estado=="Aplicada"?"Aplicada por el docente":f.Estado)</b></div>
+<h2>@f.Unidad</h2>
+@if(!alumno){<strong>@f.Estudiante</strong>}
+<p>Semana @f.Semana · @f.Fecha.ToString("dd/MM/yyyy") · @f.Inicio.ToString(@"hh\:mm") – @f.Fin.ToString(@"hh\:mm") · Sesión @f.SesionId</p>
+<small>Falta original F · Solicitud del @f.FechaUtc.AddHours(-5).ToString("dd/MM/yyyy HH:mm") (Lima)</small>
+@if(!docente){
+<p><b>Motivo</b> · @f.Motivo</p>
+if(f.Archivo.HasValue){<a href="@(Url.Content("~/fut/descargar/") + f.Archivo)">Descargar justificante PNG</a>}
+if(f.Respuesta!=null){<p><b>Respuesta</b> · @f.Respuesta</p>}
+}
+@if(!f.Valida && (f.Estado=="Pendiente" || f.Estado=="Aprobada")){
+<p role="alert">La asistencia cambió. Esta solicitud ya no puede aplicarse.</p>
+}
+@if(admin && f.Estado=="Pendiente"){
+<form method="post" action="@(Url.Content("~/fut/decidir/") + f.Id)">
+@Html.AntiForgeryToken()
+<label>Respuesta administrativa<textarea name="texto" required maxlength="1000"></textarea></label>
+@if(f.Valida){<button name="accion" value="Aprobar">Aprobar</button>}
+<button class="rechazo" name="accion" value="Rechazar">Rechazar</button>
+</form>
+}
+@if(docente){
+<a href="@Url.Content("~"+f.Ruta)">Ver asistencia</a>
+if(f.Estado=="Aprobada" && f.Valida){
+<form method="post" action="@(Url.Content("~/fut/aplicar/") + f.Id)" data-confirmar="La rectificación será definitiva. ¿Aplicar FJ?">
+@Html.AntiForgeryToken()<button>Aplicar FJ</button></form>
+}
+}
+</article>
+}
+</main></body></html>
+

@@ -1,0 +1,249 @@
+﻿@using System.Linq
+@using System.Globalization
+@model AURA.Entidades.Calendario
+@{
+    var es = CultureInfo.GetCultureInfo("es-PE");
+    var raiz = Url.Content("~/docente/unidades");
+    var ruta = Model.Unidad == null ? raiz : raiz + "/" + Model.Unidad.Id;
+    var semana = Model.Curso == null ? ruta : ruta + "/grupo/" + Model.Curso.Id + "/semana/" + Model.Semana;
+    var titulo = Model.Panel ? "Resumen académico" : Model.Unidad == null ? "Unidades didácticas" : Model.Unidad.Nombre;
+    var indicadores = (AURA.Negocio.Totales)ViewBag.Indicadores;
+}
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>@titulo · AURA</title>
+    <link rel="stylesheet" href="~/Content/aura.css" />
+    <link rel="stylesheet" href="~/Content/panel.css" />
+    <script defer src="~/Scripts/panel.js"></script>
+</head>
+<body class="campus">
+<aside>
+    <a class="identidad" href="~/docente/dashboard"><img src="~/Content/logo.png" alt="Instituto Argentina" /> AURA</a>
+    <nav aria-label="Área docente">
+        <a href="~/docente/dashboard" class="@(Model.Panel ? "actual" : "")"><span>◫</span> Dashboard</a>
+        <a href="~/docente/reportes"><span>▥</span> Reportes y estadísticas</a>
+        <a href="@raiz" class="@(Model.Panel ? "" : "actual")"><span>▤</span> Mis unidades</a>
+        <a href="~/fut"><span>◈</span> Alertas académicas</a>
+    </nav>
+    <form method="post" action="~/cuenta/salir">@Html.AntiForgeryToken()<button>Cerrar sesión</button></form>
+</aside>
+<main>
+    <header><div><small>Portal docente · IESTP Argentina</small><strong>@Model.Nombre</strong></div>
+    <div class="reloj">Lima · @Model.Hoy.ToString("ddd d MMM yyyy", es)</div></header>
+    @if (System.Configuration.ConfigurationManager.AppSettings["AuraProduccion"] != "1" || System.Environment.GetEnvironmentVariable("AURA_DATOS_REALES") != "1")
+    {
+        <div class="aviso">Entorno local · Datos de demostración</div>
+    }
+    @if (Model.Unidad != null)
+    {
+        <nav class="migas" aria-label="Ruta">
+            <a href="@raiz">Mis unidades</a>
+            @if (Model.Semana.HasValue) { <a href="@ruta">@titulo</a> }
+            @if (Model.Dia.HasValue) { <a href="@semana">Semana @Model.Semana</a> }
+            @if (Model.Sesion.HasValue) { <a href="@(semana + "/dia/" + Model.Dia)">Horarios del día</a> }
+        </nav>
+    }
+    <h1>@titulo</h1>
+    @if (Model.Panel)
+    {
+        <section class="metricas" aria-label="Indicadores">
+            <article>Cursos asignados<strong>@Model.Unidades.Count</strong></article>
+            <article>Estudiantes activos<strong>@(Model.Estudiantes == 0 ? "Sin datos" : Model.Estudiantes.ToString())</strong></article>
+            <article>Sesiones programadas<strong>@Model.Clases.Count</strong></article>
+            <article>Asistencia registrada<strong>@(indicadores.Evaluadas == 0 ? "Sin datos" : (100m * indicadores.Cantidades[0] / indicadores.Evaluadas).ToString("0.#", es) + " %")</strong><small>P · Presente sobre registros evaluados</small></article>
+        </section>
+        <p class="tarjeta">Evaluadas <b>@indicadores.Evaluadas</b> · Pendiente histórico <b>@indicadores.Cantidades[4]</b> · Sin registrar <b>@indicadores.Cantidades[5]</b> · <a href="~/docente/reportes">Ver estadísticas</a></p>
+        <section class="tarjeta" aria-labelledby="servicio-titulo">
+            <h2 id="servicio-titulo">Mis unidades por servicio web</h2>
+            <p><code>GET /api/mis-unidades</code> · JSON</p>
+            <button type="button" id="consultar-api" data-raiz="@Url.Content("~/")">Consultar unidades</button>
+            <p id="estado-api" role="status">Pulsa el botón para consultar tus asignaciones actuales.</p>
+            <ul id="unidades-api"></ul>
+        </section>
+        <script defer src="~/Scripts/mis-unidades.js"></script>
+        <h2>Mis unidades didácticas</h2>
+    }
+    @if (Model.Unidad == null)
+    {
+        if (Model.Unidades.Count == 0) { <p class="vacio">Aún no hay unidades asignadas.</p> }
+        <div class="rejilla">
+        @foreach (var u in Model.Unidades)
+        {
+            <a class="ficha curso" href="@(raiz + "/" + u.Id)">
+                <small>UD @u.Id</small><strong>@u.Nombre</strong>
+                @foreach (var g in Model.Cursos.Where(x => x.UnidadId == u.Id))
+                {
+                    <span>@g.Programa · @g.Periodo · Grupo @g.Grupo</span>
+                }
+                <b>Ver calendario →</b>
+            </a>
+        }
+        </div>
+        if (Model.Panel)
+        {
+            <h2>Agenda de hoy</h2>
+            if (!Model.Clases.Any(c => c.Fecha == Model.Hoy)) { <p class="vacio">No hay sesiones programadas para hoy.</p> }
+            foreach (var c in Model.Clases.Where(x => x.Fecha == Model.Hoy))
+            {
+                var g = Model.Cursos.Single(x => x.Id == c.GrupoId);
+                <a class="ficha" href="@(raiz + "/" + g.UnidadId + "/grupo/" + g.Id + "/semana/" + c.Semana + "/dia/" + c.DiaId + "/sesion/" + c.Id)">
+                <small>HOY · @c.Horario</small><strong>@g.Nombre</strong>@c.Tema</a>
+            }
+        }
+    }
+    else if (!Model.Semana.HasValue)
+    {
+        if (Model.Cursos.Count == 0) { <p class="vacio">Esta unidad aún no tiene un periodo programado.</p> }
+        foreach (var g in Model.Cursos)
+        {
+            <h2>@g.Periodo · Grupo @g.Grupo</h2><p>@g.Programa · 15 semanas</p>
+            <section class="rejilla semanas">
+            @for (int n = 1; n <= 15; n++)
+            {
+                var inicio = g.Inicio.AddDays(7 * (n-1));
+                var fin = inicio.AddDays(6);
+                var cantidad = Model.Clases.Count(c => c.GrupoId == g.Id && c.Semana == n);
+                <a class="ficha @(cantidad > 0 ? "programada" : "")" href="@(ruta + "/grupo/" + g.Id + "/semana/" + n)">
+                    <strong>Semana @n</strong>
+                    <span>@inicio.ToString("dd MMM", es) – @fin.ToString("dd MMM", es)</span>
+                    <small>@(cantidad == 0 ? "Sin sesiones" : cantidad == 1 ? "1 sesión" : cantidad + " sesiones")</small>
+                    @if (Model.Hoy >= inicio && Model.Hoy <= fin) { <b>Semana actual</b> }
+                </a>
+            }
+            </section>
+        }
+    }
+    else
+    {
+        <h2>Semana @Model.Semana · Grupo @Model.Curso.Grupo · @Model.Curso.Periodo</h2>
+        if (!Model.Clases.Any()) { <p class="vacio">Sin sesiones programadas esta semana.</p> }
+        foreach (var dia in Model.Clases.GroupBy(x => x.Fecha))
+        {
+            var url = semana + "/dia/" + dia.First().DiaId;
+            var fecha = dia.Key.ToString("dddd d 'de' MMMM yyyy", es);
+            if (!Model.Dia.HasValue)
+            {
+                <a class="ficha dia" href="@url"><strong>@fecha</strong>
+                @if (dia.Key == Model.Hoy) { <b>HOY</b> }
+                <span>@string.Join(" · ", dia.Select(x => x.Horario))</span></a>
+            }
+            else
+            {
+                <p>@fecha @if (dia.Key == Model.Hoy) { <b>HOY</b> }</p>
+                foreach (var c in dia)
+                {
+                    if (!Model.Sesion.HasValue)
+                    {
+                        <a class="ficha" href="@(url + "/sesion/" + c.Id)"><small>@c.Horario</small><strong>@c.Tema</strong>Consultar sesión →</a>
+                    }
+                    else
+                    {
+                        <article class="detalle"><small>Sesión @c.Id · @(c.Editable(Model.Hoy) ? "Registro manual" : "Solo consulta")</small><h2>@c.Tema</h2>
+                        <strong>@c.Horario · Lima</strong><p>@Model.Curso.Programa</p><p>Docente · @Model.Nombre</p></article>
+                    }
+                }
+            }
+        }
+    }
+    @if (Model.Nomina != null)
+    {
+        var editar = ViewBag.Contexto != null && Model.Nomina.Any(a => a.Activa && a.Codigo != "FJ");
+        var activos = Model.Nomina.Where(a => a.Activa).ToList();
+        var filtrada = !string.IsNullOrEmpty(Model.Filtro);
+        <section class="nomina" id="nomina" aria-labelledby="titulo-nomina">
+            <h2 id="titulo-nomina">Estudiantes matriculados</h2>
+            <p>Grupo @Model.Curso.Grupo · @Model.Nomina.Count @(filtrada ? "coincidencias" : "registros") · Incluye matrículas inactivas</p>
+            <div class="conteos" aria-label="Asistencia guardada de matrículas activas">
+                @foreach (var codigo in new[] { "A", "F", "T", "P", "FJ", "" })
+                {
+                    var nombre = codigo == "A" ? "Presentes" : codigo == "F" ? "Faltas" : codigo == "T" ? "Tardanzas" :
+                        codigo == "P" ? "Pendientes" : codigo == "FJ" ? "Justificadas" : "Sin registrar";
+                    <span>@nombre <b>@activos.Count(a => (a.Codigo ?? "") == codigo)</b></span>
+                }
+            </div>
+            <p class="nota">Resumen guardado · Matrículas activas @(filtrada ? "del filtro" : "del grupo")</p>
+            <form method="post" action="@(Request.Path + "#nomina")" class="buscar" autocomplete="off">
+                @Html.AntiForgeryToken()
+                <label for="buscar">Nombre, apellido o DNI completo</label>
+                <input type="search" id="buscar" name="buscar" maxlength="100" value="@(Model.Nomina.Count == 0 ? null : Model.Filtro)" placeholder="Buscar en este grupo" />
+                <button type="submit">Buscar</button>
+                @if (filtrada) { <a href="@(Request.Path + "#nomina")">Limpiar</a> }
+            </form>
+            @if (Model.Nomina.Count == 0)
+            {
+                <p class="vacio" role="status">@(filtrada ? "Sin coincidencias en este grupo." : "Este grupo aún no tiene matrículas.")</p>
+            }
+            else
+            {
+                <form id="registro" autocomplete="off" action="@Request.Path" method="post">
+                @if (editar)
+                {
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="contexto" value="@ViewBag.Contexto" />
+                    <input type="hidden" name="operacion" value="guardar" />
+                    <p>P · Presente &nbsp; F · Falta &nbsp; T · Tardanza</p>
+                }
+                <table aria-label="Nómina del grupo">
+                    <thead><tr><th scope="col">N.º</th><th scope="col">Nombres</th><th scope="col">Apellidos</th>
+                    <th scope="col">DNI</th><th scope="col">Matrícula</th><th scope="col">Asistencia</th></tr></thead>
+                    <tbody>
+                    @for (int i = 0; i < Model.Nomina.Count; i++)
+                    {
+                        var alumno = Model.Nomina[i];
+                        <tr class="alumno">
+                            <td data-label="N.º">@(i + 1)</td>
+                            <td data-label="Nombres">@alumno.Nombres</td>
+                            <td data-label="Apellidos">@alumno.Apellidos</td>
+                            <td data-label="DNI">@(alumno.Dni ?? "Sin registrar")</td>
+                            <td data-label="Matrícula"><span class="@(alumno.Activa ? "activa" : "inactiva")">@(alumno.Activa ? "Activa" : "Inactiva")</span></td>
+                            <td data-label="Asistencia">
+                                <small>Guardado · @(alumno.Codigo == "A" ? "P · Presente" : alumno.Asistencia.HasValue ? alumno.Asistencia.Value.ToString() : "Sin registrar")</small>
+                                @if (editar && alumno.Activa && alumno.Codigo != "FJ")
+                                {
+                                    var clave = alumno.EstudianteId;
+                                    var version = alumno.VersionFila == null ? "" : System.Convert.ToBase64String(alumno.VersionFila);
+                                    <input type="hidden" name="alumno" value="@clave" />
+                                    <input type="hidden" name="version_@(clave)" value="@version" />
+                                    <div class="marcas" role="group" aria-label="Asistencia de @alumno.Nombres @alumno.Apellidos">
+                                        @foreach (var letra in new[] { "P", "F", "T" })
+                                        {
+                                            var marcado = alumno.Codigo == (letra == "P" ? "A" : letra);
+                                            <label><input type="radio" name="marca_@(clave)" value="@letra" checked="@marcado" /><span>@letra</span></label>
+                                        }
+                                    </div>
+                                    <input type="text" class="observacion" name="nota_@(clave)" value="@alumno.Observacion" maxlength="300"
+                                        aria-label="Observación de tardanza de @alumno.Nombres" placeholder="Observación opcional" />
+                                }
+                                else if (alumno.Codigo == "T") { <span>@alumno.Observacion</span> }
+                            </td>
+                        </tr>
+                    }
+                    </tbody>
+                </table>
+                @if (editar)
+                {
+                    <div class="acciones">
+                        <button type="submit">Guardar asistencias</button>
+                        <span role="status" id="resultado"></span>
+                        <a href="@Request.Path" target="_blank" rel="noopener">Consultar versión guardada</a>
+                    </div>
+                    <noscript>Activa JavaScript para guardar y conservar los cambios ante errores.</noscript>
+                }
+                </form>
+            }
+            @if (filtrada) { <a href="@(Request.Path + "#nomina")">Volver al grupo completo</a> }
+        </section>
+    }
+</main>
+<div id="cargando" role="status" hidden>Cargando…</div>
+</body>
+</html>
+
+
+
+
+
+
+

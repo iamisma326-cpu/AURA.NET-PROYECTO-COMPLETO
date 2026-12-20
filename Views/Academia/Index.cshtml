@@ -1,0 +1,75 @@
+﻿@model AURA.Presentacion.Models.Academia
+@using System.Linq
+@{
+ var m=Model.Modulo;
+ var persona=m=="docentes" || m=="estudiantes";
+ var par=m=="asignaciones" || m=="matriculas";
+}
+<!doctype html><html lang="es"><head>
+<meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Gestión académica · AURA</title>
+<link rel="stylesheet" href="~/Content/aura.css"/><link rel="stylesheet" href="~/Content/panel.css"/><link rel="stylesheet" href="~/Content/admin.css"/>
+</head><body class="campus gestion">
+<aside><a class="identidad" href="~/admin"><img src="~/Content/logo.png" alt="Instituto Argentina"/> AURA</a>
+<nav aria-label="Gestión"><a href="~/admin">Panel principal</a>
+@foreach(var item in AURA.Presentacion.Models.Academia.Modulos){
+ <a class="@(item==m?"actual":"")" href="@(Url.Content("~/academia?modulo=") + item)">@(item=="auditoria"?"Auditoría":item=="matriculas"?"Matrículas":char.ToUpper(item[0])+item.Substring(1))</a>
+}
+<a href="~/admin/programas">Programas</a><a href="~/admin/unidades">Unidades</a></nav>
+<form method="post" action="~/cuenta/salir">@Html.AntiForgeryToken()<button>Cerrar sesión</button></form></aside>
+<main><header>Administración académica</header>
+<h1>@(m=="auditoria"?"Auditoría":m=="matriculas"?"Matrículas":char.ToUpper(m[0])+m.Substring(1))</h1>
+@if(Model.Mensaje!=null){<p role="status" class="aviso">@Model.Mensaje</p>}
+@if(Model.Codigo!=null){
+<section class="tarjeta"><h2>Código de acceso</h2><p>Verifique la identidad y entregue este código en privado. Se muestra una sola vez y vence en 20 minutos. Se canjea en Primer acceso o recuperación.</p><details><summary>Mostrar código privado</summary><code>@Model.Codigo</code></details></section>
+}
+@if(m=="roles"){<p>El rol se asigna al crear la cuenta en Docentes o Estudiantes. Para revocar el acceso, desactive la cuenta en el perfil correspondiente. No se permite elevar privilegios aquí.</p>}
+else if(m=="auditoria"){<p>Registro de gestión y cambios de asistencia en hora UTC. Solo lectura.</p>}
+else {
+<section class="tarjeta"><h2>Gestionar registro</h2>
+<p>Para activar o desactivar use solo los códigos. Para registrar o editar complete los datos del módulo.</p>
+@if(persona){<p>El alta asigna el rol de @(m=="docentes"?"docente":"estudiante"). Para recuperar el acceso indique el código del perfil. Para perfiles sin cuenta ingrese el código y el correo verificado. El correo se fija al crear la cuenta.</p>}
+@if(par){<p>Para cambiar de vínculo desactive el anterior y registre el nuevo.</p>}
+@if(m=="sesiones"){<p>La edición solo cambia el tema de sesiones programadas sin asistencia. La fecha debe estar dentro de las 15 semanas.</p>}
+<form class="academia" method="post" action="~/academia/guardar">
+@Html.AntiForgeryToken()
+<input type="hidden" name="modulo" value="@m"/><input type="hidden" name="revision" value="@Model.Revision"/>
+<label>Operación<select required name="operacion"><option value="">Elegir</option><option value="crear">Registrar</option>
+@if(!par){<option value="editar">Editar</option>}
+<option value="activar">Activar</option><option value="desactivar">Desactivar</option>
+@if(persona){<option value="vincular">Crear cuenta para perfil existente</option><option value="recuperar">Recuperar acceso</option>}</select></label>
+<label>@(m=="asignaciones"?"Código docente":m=="matriculas"?"Código grupo":"Código")<input type="number" min="1" name="codigo" required/></label>
+@if(par){
+<label>@(m=="matriculas"?"Código estudiante":"Código unidad")<input name="vinculo" type="number" min="1" required/></label>
+}else if(m=="horarios"){
+<label>Inicio<input type="time" name="inicio"/></label><label>Fin<input type="time" name="fin"/></label>
+}else{
+<label>@(m=="sesiones"?"Tema":m=="grupos"?"Nombre de sección":"Nombre")<input name="nombre" maxlength="150"/></label>
+}
+@if(m=="estudiantes"){<label>Apellidos<input name="apellido" maxlength="120"/></label>}
+@if(persona){<label>Correo institucional<input type="email" name="correo" maxlength="256"/></label>}
+@if(m=="sesiones" || m=="periodos"){<label>@(m=="periodos"?"Fecha de inicio":"Fecha de clase")<input name="fecha" type="date"/></label>}
+@if(m=="grupos" || m=="sesiones"){
+ foreach(var campo in (m=="grupos"?new[]{"Programa","Periodo","Docente","Unidad"}:new[]{"Grupo","Horario"})){
+ <label>Código de @campo<input type="number" min="1" name="@campo"/></label>
+ }
+}
+<label><input type="checkbox" name="confirmar" value="true" required/> Confirmo la operación</label><button>Guardar</button>
+</form></section>
+}
+<form class="buscar" method="post" action="~/academia/buscar">@Html.AntiForgeryToken()
+<input type="hidden" name="modulo" value="@m"/><label>Buscar por código o detalle <input name="buscar" value="@Model.Buscar" maxlength="100"/></label><button>Buscar</button>
+@if(Model.Pagina>1){<button name="pagina" value="@(Model.Pagina-1)">Anterior</button>}
+<span>Página @Model.Pagina</span>
+@if(Model.Filas.Length>30){<button name="pagina" value="@(Model.Pagina+1)">Siguiente</button>}
+</form>
+<div class="tabla"><table><thead><tr><th>Código</th><th>Detalle</th><th>Estado</th></tr></thead><tbody>
+@foreach(var fila in Model.Filas.Take(30)){
+<tr><td>@fila.Codigo @(par?" / "+fila.Vinculo:"")</td><td>@fila.Detalle</td><td>@(m=="auditoria"?(fila.Vinculo==1?"Gestión":"Asistencia"):(fila.Activo?"Activo":"Inactivo"))</td></tr>
+}
+</tbody></table></div>
+@if(Model.Filas.Length==0){<p>No hay registros para esta consulta.</p>}
+</main></body></html>
+
+
+

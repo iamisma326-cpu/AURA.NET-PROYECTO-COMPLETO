@@ -1,0 +1,147 @@
+﻿@using AURA.Entidades
+@model AURA.Entidades.Administracion
+@{
+    var titulo = Administracion.Secciones[Model.Seccion];
+    var r = Model.Reporte;
+    var c = Model.Corte;
+}
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>@titulo · Administración AURA</title>
+    <link rel="stylesheet" href="~/Content/aura.css" /><link rel="stylesheet" href="~/Content/panel.css" />
+    <link rel="stylesheet" href="~/Content/admin.css" />
+</head>
+<body class="campus gestion">
+<aside>
+    <a class="identidad" href="~/admin"><img src="~/Content/logo.png" alt="Instituto Argentina" /> AURA</a>
+    <nav aria-label="Administración">
+    @foreach (var item in Administracion.Secciones)
+    {
+        <a class="@(Model.Seccion == item.Key ? "actual" : "")" href="@(item.Key == "inicio" ? Url.Content("~/admin") : Url.Content("~/admin/") + item.Key)">@item.Value</a>
+    }
+        <a href="~/academia">Gestión académica y cuentas</a>
+        <a href="~/fut"><span>◈</span> Solicitudes FUT</a>
+    </nav>
+    <form method="post" action="~/cuenta/salir">@Html.AntiForgeryToken()<button>Cerrar sesión</button></form>
+</aside>
+<main>
+    <header><div><small>IESTP Argentina</small><strong>Administración académica</strong></div>
+    <a class="buzon" href="~/admin/reportes">Bandeja de reportes →</a></header>
+    @if (TempData["Gestion"] != null) { <p role="status">@TempData["Gestion"]</p> }
+    @if (Model.Seccion=="inicio" || Model.Seccion=="programas" || Model.Seccion=="unidades")
+    {
+        var cuenta=Model.Seccion=="inicio";
+        <details class="tarjeta"><summary>@(cuenta ? "Administrar acceso de docentes y estudiantes" : "Registrar o editar")</summary>
+        <form method="post" action="~/admin/guardar">
+            @Html.AntiForgeryToken()
+            <input type="hidden" name="modulo" value="@(cuenta ? "cuentas" : Model.Seccion)" />
+            @if (!cuenta) { <label>Código <input name="codigo" type="number" min="1" required /></label> }
+            <label>@(cuenta ? "Usuario institucional" : "Nombre") <input name="valor" required maxlength="@(cuenta ? 256 : 150)" /></label>
+            <label>Operación <select name="estado" required><option value="">Seleccionar</option>
+            <option value="false">@(cuenta ? "Desactivar" : "Registrar")</option>
+            <option value="true">@(cuenta ? "Activar" : "Editar")</option></select></label>
+            <button type="submit">Guardar</button>
+        </form></details>
+    }
+    <h1>@titulo</h1>
+    @if (Model.Seccion == "inicio")
+    {
+        <section class="metricas">
+        @foreach (var dato in Model.Indicadores)
+        {
+            <article>@dato.Key<strong>@dato.Value</strong></article>
+        }
+        </section>
+        <section class="detalle">
+            <small>Seguimiento de asistencia</small>
+            @if (Model.Indicadores["Estudiantes evaluados"] == 0)
+            {
+                <h2>Aún no hay registros evaluables</h2><p>Los pendientes y las sesiones sin marcar no generan alertas.</p>
+            }
+            else
+            {
+                <h2>@Model.Indicadores["Estudiantes en riesgo"] estudiantes con alerta</h2>
+            }
+            <p>Cada estudiante cuenta una vez según su mayor porcentaje de inasistencia entre matrículas activas de todos los periodos. Alerta preventiva desde 25 % y riesgo de desaprobación desde 30 %. Una sesión registrada tiene al menos una marca A, F, T o FJ.</p>
+            <a href="~/admin/reportes">Revisar reportes recibidos →</a>
+        </section>
+    }
+    else if (r != null)
+    {
+        <p><a href="~/admin/reportes">← Volver a la bandeja</a></p>
+        <article class="detalle">
+            <small>Reporte n.º @r.Id · Recibido el @r.FechaLima · Lima</small>
+            <h2>@r.Unidad · Semana @r.Semana</h2>
+            <p>@r.Docente · Grupo @r.Grupo · @r.Periodo</p>
+            <p>Destinatario · @r.Destino</p>
+            <p>@c.Estudiantes matrículas activas · @c.Sesiones sesiones · @(c.A+c.F+c.T+c.FJ) marcas evaluadas</p>
+            <div class="conteos">
+                <span>P · Presente <b>@c.A</b></span><span>Faltas <b>@c.F</b></span><span>Tardanzas <b>@c.T</b></span>
+                <span>Justificadas <b>@c.FJ</b></span><span>Pendientes históricos <b>@c.P</b></span><span>Sin registrar <b>@c.SinRegistrar</b></span>
+            </div>
+        </article>
+        <h2>Alertas al momento del envío (@c.Riesgos.Count)</h2>
+        if (c.Riesgos.Count == 0)
+        {
+            <p class="vacio">@(c.A+c.F+c.T+c.FJ == 0 ? "Sin marcas evaluables." : "Ningún estudiante alcanzó el umbral preventivo.")</p>
+        }
+        else
+        {
+            <div class="tabla"><table><thead><tr><th>Estudiante</th><th>Faltas</th><th>Tardanzas</th><th>Inasistencia</th><th>Alerta</th></tr></thead>
+            <tbody>@foreach (var a in c.Riesgos)
+            {
+                <tr><td>@a.Nombre</td><td>@a.F</td><td>@a.T</td><td>@a.Porcentaje.ToString("0.##") %</td>
+                    <td>@(a.Porcentaje >= 30 ? "Riesgo de desaprobación" : "Preventiva")</td></tr>
+            }</tbody></table></div>
+        }
+        <details class="tarjeta"><summary>Captura verificada · SHA-256</summary><code>@System.BitConverter.ToString(r.Huella).Replace("-", "")</code></details>
+    }
+    else
+    {
+        <form class="buscar" method="post" action="@Request.Path" autocomplete="off">
+            @Html.AntiForgeryToken()
+            <label for="buscar">Buscar en @titulo.ToLowerInvariant()</label>
+            <input id="buscar" name="buscar" value="@Model.Buscar" maxlength="120" type="search" />
+            <button>Buscar</button><a href="@Request.Path">Limpiar</a>
+        </form>
+        if (Model.Cantidad == 0)
+        {
+            <p class="vacio">@(Model.Buscar.Length>0 ? "No hay coincidencias." : Model.Seccion=="reportes" ? "Aún no se han recibido reportes." : "No hay registros.")</p>
+        }
+        else
+        {
+            <div class="tabla">
+            @if (Model.Bandeja != null)
+            {
+                <table><thead><tr><th>Recibido · Lima</th><th>Docente</th><th>Unidad y grupo</th><th>Semana</th><th>Detalle</th></tr></thead>
+                <tbody>@foreach (var fila in Model.Bandeja)
+                {
+                    <tr><td>@fila.FechaLima</td><td>@fila.Docente</td><td>@fila.Unidad · @fila.Grupo · @fila.Periodo</td>
+                    <td>@fila.Semana</td><td><a href="@(Url.Content("~/admin/reportes/")+fila.Id)">Ver reporte @fila.Id</a></td></tr>
+                }</tbody></table>
+            }
+            else
+            {
+                <table><thead><tr><th>@titulo</th><th>Referencia</th><th>Detalle</th></tr></thead>
+                <tbody>@foreach (var fila in Model.Filas)
+                {
+                    <tr><td>@fila.Nombre @if(Model.Seccion=="programas" || Model.Seccion=="unidades"){<small> · Código @fila.Id</small>}</td><td>@fila.Contexto</td><td><details><summary>Ver detalle</summary>@fila.Detalle</details></td></tr>
+                }</tbody></table>
+            }
+            </div>
+            <form class="paginas" method="post" action="@Request.Path">
+                @Html.AntiForgeryToken()
+                <input type="hidden" name="buscar" value="@Model.Buscar" />
+                @if (Model.Pagina>1) { <button name="pagina" value="@(Model.Pagina-1)">← Anterior</button> }
+                <span>@Model.Cantidad registros · Página @Model.Pagina de @Model.Paginas</span>
+                @if (Model.Pagina<Model.Paginas) { <button name="pagina" value="@(Model.Pagina+1)">Siguiente →</button> }
+            </form>
+        }
+    }
+</main></body></html>
+
+
+
+

@@ -1,0 +1,22 @@
+﻿.selector,.opciones,.informes .buscar{display:flex;align-items:center;flex-wrap:wrap;gap:.55rem}
+.selector a,.opciones a,.informes main button{display:inline-block;padding:.6rem .85rem;border:1px solid #aacfd4;border-radius:.65rem;text-decoration:none;background:white;font-weight:600}
+.selector .elegida,.selector a:hover,.informes main button{background:#0a4d68;color:white}
+.informes main button:hover{background:#006968}
+.informes .detalle h2,.graficos h2,.bloque h2{margin-top:.4rem}
+.graficos{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:1rem;margin-top:1rem}
+.graficos article,.bloque{background:white;border-radius:1rem;border:1px solid #d7e6ec;padding:clamp(1rem,2vw,1.6rem);margin-bottom:1rem}
+.barra-dato{display:grid;grid-template-columns:10rem 1fr 2rem 4rem;align-items:center;gap:.5rem;margin-bottom:.75rem;font-size:.92rem}
+.barra-dato progress{width:100%;height:1rem;accent-color:#007979}
+.barra-dato:nth-of-type(2) progress{accent-color:#ba4830}
+.barra-dato:nth-of-type(3) progress{accent-color:#b87706}
+.barra-dato:nth-of-type(n+5) progress{accent-color:#637889}
+.numero{font-size:2rem}.bloque summary{cursor:pointer;color:#0a4d68;font-weight:600;padding:.85rem 0}
+.estudiante{border-top:1px solid #d7e6ec;padding:.4rem 0}
+.estudiante summary span{display:inline-block;margin:.25rem .5rem;padding:.2rem .65rem;border-radius:1rem;background:#e0f6f3}
+.estudiante summary .alerta{background:#ffecd7;color:#923800}
+.informes .buscar{margin-bottom:1.2rem}.desborde{overflow:auto}
+.informes table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+.informes td,.informes th{padding:.65rem;text-align:left;border-bottom:1px solid #deeaef;white-space:nowrap}
+.informes th{background:#edf7fa;color:#0a4d68}
+@media(max-width:1080px){.graficos{grid-template-columns:1fr}}
+@media(max-width:760px){.informes aside nav,.campus aside nav{flex-wrap:wrap}.barra-dato{grid-template-columns:1fr 2rem 4rem}.barra-dato span:first-child{grid-column:1/-1}.selector a{padding:.55rem .7rem}}

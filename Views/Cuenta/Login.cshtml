@@ -1,0 +1,68 @@
+﻿@model AURA.Presentacion.Models.LoginViewModel
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Acceso institucional · AURA</title>
+    <link rel="stylesheet" href="~/Content/aura.css" />
+    <script defer src="~/Scripts/login.js"></script>
+</head>
+<body class="acceso">
+<main class="panel">
+    <header>
+        <img src="~/Content/logo.png" alt="" width="76" />
+        <strong>AURA</strong>
+        <p>Instituto de Educación Superior Tecnológico Público Argentina</p>
+    </header>
+    <section>
+    @if (User.Identity.IsAuthenticated)
+    {
+        <h1>Sesión iniciada</h1>
+        <p>@User.Identity.Name</p>
+        if (User.IsInRole("Estudiante"))
+        {
+            <p><a href="~/alumno">Ir a mi panel</a></p>
+        }
+        else if (User.IsInRole("Administrador"))
+        {
+            <p><a href="~/admin">Ir a Administración</a></p>
+        }
+        else if (User.IsInRole("Docente"))
+        {
+            <p><a href="~/docente/dashboard">Ir al Dashboard</a></p>
+        }
+        else
+        {
+            <p>Tu perfil aún no tiene un panel disponible.</p>
+        }
+        <form method="post" action="~/cuenta/salir">@Html.AntiForgeryToken()<button>Cerrar sesión</button></form>
+    }
+    else
+    {
+        <h1>Iniciar sesión</h1>
+        <p>Ingresa con tu cuenta institucional.</p>
+        <form method="post" action="~/cuenta/login" id="login">
+            @Html.AntiForgeryToken()
+            <input type="hidden" name="returnUrl" value="@Model.Destino" />
+            <label for="correo">Correo institucional</label>
+            <input id="correo" name="correo" type="email" value="@Model.Correo" autocomplete="username" maxlength="256" required />
+            <label for="clave">Contraseña</label>
+            <input id="clave" name="clave" type="password" autocomplete="current-password" maxlength="256" required />
+            @if (Model.Error != null)
+            {
+                <p role="alert">@Model.Error</p>
+            }
+            <button type="submit">Ingresar</button>
+        </form>
+    }
+    <a href="~/academia/acceso">Primer acceso o recuperación</a>
+    </section>
+</main>
+</body>
+</html>
+
+
+
+
+
