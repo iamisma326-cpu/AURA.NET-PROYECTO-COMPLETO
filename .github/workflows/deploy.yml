@@ -72,8 +72,10 @@ jobs:
           Get-ChildItem publish | Select-Object Name, Mode | Format-Table -AutoSize
           Write-Host "Paquete verificado: $((Get-ChildItem publish -Recurse -File).Count) archivos"
 
-      # Crea/actualiza la rama huérfana 'deploy' con SOLO el sitio compilado en la raíz.
+      # Actualiza la rama 'deploy' con SOLO el sitio compilado en la raíz.
       # En MonsterASP: Git deploy -> repositorio + rama 'deploy' + tipo 'Static' -> Pull latest -> Publish.
+      # Se añade un commit sobre el historial existente (sin force push) para que
+      # el panel de MonsterASP pueda hacer Pull latest sin Reset (hard).
       - name: Actualizar rama deploy
         shell: pwsh
         run: |
@@ -81,16 +83,26 @@ jobs:
           git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
           $destino = Join-Path $env:RUNNER_TEMP "deploy-branch"
           if (Test-Path $destino) { Remove-Item -Recurse -Force $destino }
-          git worktree add --detach $destino
+          git fetch origin deploy 2>$null
+          $tieneRama = $LASTEXITCODE -eq 0
+          if ($tieneRama) { git worktree add --detach $destino origin/deploy }
+          else { git worktree add --detach $destino }
           Push-Location $destino
           try {
-            git checkout --orphan deploy-nueva
-            git rm -rf . --quiet
+            if ($tieneRama) { git checkout --quiet -B deploy }
+            else { git checkout --quiet --orphan deploy }
+            Get-ChildItem -Force | Where-Object { $_.Name -ne '.git' } | Remove-Item -Recurse -Force
             Copy-Item -Recurse -Force "$env:GITHUB_WORKSPACE\publish\*" .
             git add -A
-            git commit --quiet -m "Sitio publicado desde $env:GITHUB_SHA"
-            git push --force origin HEAD:deploy
-            if ($LASTEXITCODE -ne 0) { throw "No se pudo actualizar la rama deploy" }
+            git diff --cached --quiet
+            if ($LASTEXITCODE -eq 0) {
+              Write-Host "Sin cambios en el sitio publicado; no se crea commit nuevo."
+            }
+            else {
+              git commit --quiet -m "Sitio publicado desde $env:GITHUB_SHA"
+              git push origin HEAD:deploy
+              if ($LASTEXITCODE -ne 0) { throw "No se pudo actualizar la rama deploy" }
+            }
           }
           finally {
             Pop-Location
