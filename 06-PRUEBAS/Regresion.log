@@ -1,0 +1,368 @@
+OK  Conexión con AuraEnsayo_6f70564d97684e46a19fc2a676b241b8
+OK  Dos cuentas Windows se resuelven a docentes distintos
+OK  Cuenta sin perfil rechazada
+OK  Identidad no autenticada rechazada
+OK  Docente 1 ve solo su unidad
+OK  Docente 2 ve solo su unidad
+OK  Ambos docentes pueden consultar su propia unidad
+OK  Detalle cruzado rechazado en ambos sentidos
+OK  ADO.NET conserva el parámetro y revierte la transacción
+OK  LINQ to SQL produjo una consulta parametrizada con JOIN
+OK  Cambio de HOY en Lima a las 05:00 UTC
+OK  Filtro SQL cruzado de calendario
+OK  Tres fechas distintas y cinco sesiones del curso
+OK  Calendario mediante LINQ to SQL
+OK  SQL rechaza la cuarta fecha semanal
+OK  Matrículas activas e inactivas sin asistencia inventada
+OK  DNI opcional y ceros iniciales
+OK  SQL excluye docente y sesión ajenos
+OK  Búsqueda LINQ to SQL por apellido
+OK  LINQ to SQL lee asistencia y ROWVERSION
+OK  SQL rechaza DNI corto
+OK  SQL rechaza DNI con letra
+OK  SQL rechaza DNI repetido
+OK  SQL rechaza Matrícula duplicada
+OK  SQL rechaza Usuario sin perfil de estudiante
+OK  Asignación inactiva bloquea unidad y nómina
+OK  Asignación restaurada tras rollback
+OK  Reaprovisionar conserva usuarios, perfiles y matrículas
+OK  Umbral de 25 % y FJ evaluada
+OK  Umbral de 30 %
+OK  Tres tardanzas completas por falta
+OK  FJ exenta y ausencia de denominador
+OK  P histórico distinto de A y sin registrar
+OK  Consolidado con matrícula inactiva excluida
+OK  Semana sin clases no genera faltas
+OK  Revalidación SQL de grupo ajeno
+OK  Perfil y matrícula según la cuenta autenticada
+OK  Calendario individual de cinco sesiones
+OK  SQL excluye grupo ajeno y cuenta sin perfil
+OK  LINQ to SQL personal sin DNI
+OK HTTPS Scripts/login.js
+OK HTTPS Scripts/alumno.js
+OK HTTPS Scripts/fut.js
+OK HTTPS Scripts/panel.js
+OK HTTPS Scripts/mis-unidades.js
+OK LoginViewModel conserva destino y script
+OK API anonima sin redireccion HTTP 401
+OK API rechaza admin
+OK API rechaza estudiante
+OK API HTTPS JSON docente 1 HTTP 200
+OK API no almacenable 1
+OK API asignaciones propias 1
+OK API contrato minimo 1
+OK API rechaza sustitucion 1
+OK Panel consumidor 1
+OK fetch HTTPS real, enlaces, sesion vencida y error de red
+OK API HTTPS JSON docente 2 HTTP 200
+OK API no almacenable 2
+OK API asignaciones propias 2
+OK API contrato minimo 2
+OK API rechaza sustitucion 2
+OK Panel consumidor 2
+OK Panel de alumno protegido
+OK IIS Express HTTPS y Razor
+OK Anonimo redirigido
+OK Cuenta inexistente
+OK Clave incorrecta
+OK Login sin token rechazado
+OK Nomina sin acceso anonimo HTTP 302
+OK Ingreso 1 y rechazo de retorno externo
+OK Cookie 1
+OK Dashboard propio 1
+OK Indicadores 1
+OK Quince enlaces 1
+OK Recorrido de las 15 semanas y vacios 1
+OK Semana inexistente 1
+OK Dia y horario 1
+OK Dos horarios en la misma fecha
+OK Sesion propia 1
+OK Sesion cruzada 1
+OK Semana ajena 1
+OK Dia fuera de semana 1
+OK Nomina aislada 1
+OK Matricula inactiva y total activo 1
+OK Busqueda autorizada 1
+OK Busqueda autorizada 1
+OK Busqueda autorizada 1
+OK Busqueda ajena vacia 1
+OK GET y POST ajenos sin DNI 1
+OK Busqueda sin token 1
+OK Listado 1 ignora docenteId
+OK Detalle propio 1
+OK Detalle ajeno 1
+OK Salida sin token rechazada 1
+OK Docente 1 sin administracion
+OK Docente 1 sin panel de alumno
+OK Cursos autorizados 1
+OK Historial de grupo 1
+OK Busqueda por nombre 1
+OK Filtro DNI autorizado 1
+OK Informe 1 semana 1
+OK Dos hojas y portada 1 semana 1
+OK DNI como texto 1 semana 1
+OK Fecha agrupada y dos horarios
+OK Resumen sin registros y sin faltas inventadas
+OK Informe 1 semana 5
+OK Dos hojas y portada 1 semana 5
+OK DNI como texto 1 semana 5
+OK Semana vacia 1
+OK Informe 1 semana 15
+OK Dos hojas y portada 1 semana 15
+OK DNI como texto 1 semana 15
+OK Consulta y Excel ajenos 1
+OK Semanas invalidas 1
+OK Excel sin token 1
+OK Consulta y exportacion sin escrituras 1
+OK Cierre 1
+OK Ingreso 2 y rechazo de retorno externo
+OK Cookie 2
+OK Dashboard propio 2
+OK Indicadores 2
+OK Quince enlaces 2
+OK Recorrido de las 15 semanas y vacios 2
+OK Semana inexistente 2
+OK Dia y horario 2
+OK Sesion propia 2
+OK Sesion cruzada 2
+OK Semana ajena 2
+OK Dia fuera de semana 2
+OK Nomina aislada 2
+OK Matricula inactiva y total activo 2
+OK Busqueda autorizada 2
+OK Busqueda autorizada 2
+OK Busqueda autorizada 2
+OK Busqueda ajena vacia 2
+OK GET y POST ajenos sin DNI 2
+OK Busqueda sin token 2
+OK Listado 2 ignora docenteId
+OK Detalle propio 2
+OK Detalle ajeno 2
+OK Salida sin token rechazada 2
+OK Docente 2 sin administracion
+OK Docente 2 sin panel de alumno
+OK Cursos autorizados 2
+OK Historial de grupo 2
+OK Busqueda por nombre 2
+OK Filtro DNI autorizado 2
+OK Informe 2 semana 1
+OK Dos hojas y portada 2 semana 1
+OK DNI como texto 2 semana 1
+OK Informe 2 semana 5
+OK Dos hojas y portada 2 semana 5
+OK DNI como texto 2 semana 5
+OK Semana vacia 2
+OK Informe 2 semana 15
+OK Dos hojas y portada 2 semana 15
+OK DNI como texto 2 semana 15
+OK Consulta y Excel ajenos 2
+OK Semanas invalidas 2
+OK Excel sin token 2
+OK Consulta y exportacion sin escrituras 2
+OK Cierre 2
+OK Administrador anonimo redirigido
+OK Login normal al Dashboard
+OK Ingreso al panel administrador
+OK Administrador sin panel de alumno
+OK Indicadores administrativos
+OK Umbrales administrativos separados
+OK Listado docentes
+OK Listado estudiantes
+OK Listado periodos
+OK Listado grupos
+OK Listado matriculas
+OK Listado asignaciones
+OK Listado horarios
+OK Listado sesiones
+OK Academia exige token
+OK Alta docente con código privado
+OK Rechaza revisión anterior
+OK Canje anónimo con token
+OK Código no reutilizable
+OK Inicio Identity sin escalamiento
+OK Formulario periodos crear
+OK Formulario horarios crear
+OK Formulario asignaciones crear
+OK Formulario grupos crear
+OK Formulario grupos desactivar
+OK Formulario grupos activar
+OK Formulario estudiantes crear
+OK Formulario matriculas crear
+OK Formulario sesiones crear
+OK Formulario sesiones editar
+OK Formulario estudiantes recuperar
+OK Consulta protegida roles
+OK Sin edición directa roles
+OK Consulta protegida auditoria
+OK Sin edición directa auditoria
+OK Gestion exige token
+OK Guardar programa false
+OK Guardar programa true
+OK Lectura sin DNI en docentes
+OK Filtro administrativo docentes
+OK Lectura sin DNI en estudiantes
+OK Filtro administrativo estudiantes
+OK Lectura sin DNI en programas
+OK Filtro administrativo programas
+OK Lectura sin DNI en unidades
+OK Filtro administrativo unidades
+OK Lectura sin DNI en grupos
+OK Filtro administrativo grupos
+OK Lectura sin DNI en asignaciones
+OK Filtro administrativo asignaciones
+OK Lectura sin DNI en reportes
+OK Filtro administrativo reportes
+OK Segunda pagina de estudiantes
+OK Busqueda y detalle de matricula
+OK Consulta administrativa sin token
+OK Sin reportes para admin
+OK Nomina protegida de admin
+OK Rol admin sin acceso docente
+OK Estudiante sin administracion
+OK Sin reportes para estudiante
+OK Nomina protegida de estudiante
+OK Rol estudiante sin acceso docente
+OK Ingreso estudiantil estudiante
+OK Titular exclusivo estudiante
+OK Quince semanas del titular estudiante
+OK Curso ajeno rechazado estudiante
+OK Historial personal sin marcas estudiante
+OK Dos horarios y docente
+OK Semana sin clases
+OK Semana fuera de rango
+OK Sin POST para asistencia estudiantil
+OK Separacion de roles
+OK Cierre de sesion estudiante
+OK Ingreso estudiantil estudiante2
+OK Titular exclusivo estudiante2
+OK Quince semanas del titular estudiante2
+OK Curso ajeno rechazado estudiante2
+OK Historial personal sin marcas estudiante2
+OK Ingreso estudiantil estudiante3
+OK Titular exclusivo estudiante3
+OK Sin acceso con matricula inactiva estudiante3
+OK Ingreso estudiantil estudiante4
+OK Titular exclusivo estudiante4
+OK Quince semanas del titular estudiante4
+OK Curso ajeno rechazado estudiante4
+OK Historial personal sin marcas estudiante4
+OK Ingreso estudiantil estudiante5
+OK Titular exclusivo estudiante5
+OK Quince semanas del titular estudiante5
+OK Curso ajeno rechazado estudiante5
+OK Historial personal sin marcas estudiante5
+OK Ingreso estudiantil estudiante6
+OK Titular exclusivo estudiante6
+OK Quince semanas del titular estudiante6
+OK Curso ajeno rechazado estudiante6
+OK Historial personal sin marcas estudiante6
+OK Ingreso estudiantil estudiante7
+OK Titular exclusivo estudiante7
+OK Quince semanas del titular estudiante7
+OK Curso ajeno rechazado estudiante7
+OK Historial personal sin marcas estudiante7
+OK Ingreso estudiantil estudiante8
+OK Titular exclusivo estudiante8
+OK Sin acceso con matricula inactiva estudiante8
+OK Cuenta desactivada
+OK Cuenta temporal activa
+OK Sesion revocada tras desactivar
+OK Bloqueo tras cinco errores
+230 comprobaciones HTTPS correctas
+OK Rechazo de escritura historica
+OK Controles solo para activos
+OK CSRF en registro
+OK Formulario de otra sesion
+OK Rechazo del boton FJ
+OK Rechazo del boton A
+OK Rechazo del boton X
+OK Observacion fuera de T
+OK Alumno inactivo, ajeno o repetido 9204
+OK Alumno inactivo, ajeno o repetido 9101
+OK Alumno inactivo, ajeno o repetido 9201
+OK Lote incompleto sin escrituras
+OK Rollback tras error en auditoria
+OK Guardado transaccional PFT
+OK P visual almacena A
+OK Lectura persistente tras recargar
+OK Reintento de alta sin duplicados
+OK Razor preselecciona P F T al recargar
+OK Marca exclusiva P · Presente en el mismo grupo
+OK Sin FUT para otros estados
+OK Marca exclusiva F · Falta en el mismo grupo
+OK Riesgo y FUT habilitado solo para falta
+OK Marca exclusiva T · Tardanza en el mismo grupo
+OK Sin FUT para otros estados
+OK Estados A F T en historial
+OK Envio sin token
+OK Envio de grupo ajeno
+OK Clave ligada a semana
+OK Error transaccional sin recepcion
+OK Envio docente confirmado tras commit
+OK Acuse de recepcion
+OK Reintento misma solicitud
+OK Misma captura con nueva solicitud
+OK Huella y datos semanales sin DNI
+OK Cambio de observacion auditado
+OK Conflicto ROWVERSION sin escritura parcial
+OK T a P limpia nota y conserva historial
+OK Reintento de cambio idempotente
+OK T a F limpia nota
+OK Sesion cerrada
+OK FJ bloqueada y P historico pendiente
+OK P historico sin preseleccion de presente
+OK Marca exclusiva FJ · Justificada en el mismo grupo
+OK Sin FUT para otros estados
+OK Marca exclusiva Pendiente histórico en el mismo grupo
+OK Sin FUT para otros estados
+OK P historica excluida del denominador
+OK Marca exclusiva F · Falta en el mismo grupo
+OK Riesgo y FUT habilitado solo para falta
+OK Pendiente y FJ en historial
+OK Excel distingue pendiente de presente y justificada
+OK Validacion interna SQL 50201
+OK Validacion interna SQL 50203
+OK Validacion interna SQL 50203
+OK Validacion interna SQL 50204
+OK Validacion interna SQL 50204
+OK Validacion interna SQL 50204
+OK Validacion interna SQL 50202
+OK Validacion interna SQL 50201
+OK Reintento conserva captura anterior tras cambio
+OK Procedimiento rechaza docente no asignado
+OK Reporte disponible en bandeja
+OK Detalle original de riesgo tras cambiar asistencia
+OK Desactivar perfil revoca acceso personal
+OK Perfil inactivo sin nuevo inicio de sesion
+OK Registro cruzado rechazado
+OK Contexto de guardado restringido
+OK Sin matricula habilitada
+OK CSRF FUT
+OK PNG falso
+OK Limite de archivo
+OK Enviar FUT con PNG HTTP 302
+OK Duplicado activo rechazado
+OK Titular descarga
+OK Privacidad en el mismo grupo
+OK No puede pedir por otra alumna
+OK Administrador recibe FUT y adjunto
+OK Rechazo
+OK Respuesta visible
+OK Nueva FUT tras rechazo sin adjunto
+OK Decisiones concurrentes serializadas
+OK Aprobacion
+OK Decision obsoleta
+OK Sin alerta ni aplicacion ajena
+OK Alerta dirigida sin documentos
+OK Enlace a asistencia
+OK Docente no decide
+OK Matricula revocada bloquea FJ
+OK Rollback al fallar cierre de alerta
+OK Aplicacion historica
+OK Reintento unico
+OK Auditoria y alerta atendida
+OK Excel rectificado
+OK Sin edicion ordinaria historica
+OK Historial y riesgo actualizados
+OK Aplicada irreversible
+96 comprobaciones de registro correctas

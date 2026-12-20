@@ -1,0 +1,14 @@
+Versión de MSBuild 18.14.0-1.26580.1+0f1a04f93 para .NET Framework
+
+  Determinando los proyectos que se van a restaurar...
+  Se ha restaurado 01-CODIGO-FUENTE\AURA.Entidades\AURA.Entidades.csproj (en 601 ms).
+  Se ha restaurado 01-CODIGO-FUENTE\AURA.Negocio\AURA.Negocio.csproj (en 599 ms).
+  Se ha restaurado 01-CODIGO-FUENTE\AURA.Datos\AURA.Datos.csproj (en 709 ms).
+  Se ha restaurado 01-CODIGO-FUENTE\AURA.Pruebas\AURA.Pruebas.csproj (en 709 ms).
+  Se ha restaurado 01-CODIGO-FUENTE\AURA.Presentacion\AURA.Presentacion.csproj (en 767 ms).
+  AURA.Entidades -> 01-CODIGO-FUENTE\AURA.Entidades\bin\Release\net48\AURA.Entidades.dll
+  AURA.Negocio -> 01-CODIGO-FUENTE\AURA.Negocio\bin\Release\net48\AURA.Negocio.dll
+  AURA.Datos -> 01-CODIGO-FUENTE\AURA.Datos\bin\Release\net48\AURA.Datos.dll
+  AURA.Presentacion -> 01-CODIGO-FUENTE\AURA.Presentacion\bin\AURA.Presentacion.dll
+  AURA.Pruebas -> 01-CODIGO-FUENTE\AURA.Pruebas\bin\Release\net48\AURA.Pruebas.exe
+

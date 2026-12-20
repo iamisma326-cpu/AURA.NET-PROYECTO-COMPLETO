@@ -1,0 +1,2142 @@
+{
+  "producto": "AURA.NET",
+  "alcance": "Todos los archivos salvo este manifiesto",
+  "algoritmo": "SHA-256",
+  "archivos": [
+    {
+      "ruta": "01-CODIGO-FUENTE/.gitignore",
+      "bytes": 138,
+      "sha256": "DD590D58FC92A0E0FCA582515127D2854A8B2C5CC1640B1280EDC597D3C7CB48"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/ADMINISTRACION.md",
+      "bytes": 8610,
+      "sha256": "A6EF28CF2EFC5C1D58C46142DD8B7502E9A322F73F5E7D8DE58F67DDE7C2A8EF"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AUDITORIA-ETAPA-6.md",
+      "bytes": 7268,
+      "sha256": "5387611F4712918319B3229F0C805F106F4089FDCBFEE673CCA2083B62F5B314"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Datos/AcademiaSql.cs",
+      "bytes": 5576,
+      "sha256": "590BFEA03552D1326D1D73FE46713732AD346C01D1C0D645069850872EBDAE8C"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Datos/AdministracionSql.cs",
+      "bytes": 9797,
+      "sha256": "5812BDF9DE7ACA213E3BB6EB0ED2A8FCE0FD9F60A27EA5F794433C19387A9340"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Datos/AlumnoSql.cs",
+      "bytes": 4460,
+      "sha256": "80DB3DC9D167A4A64B1A89B2C36E75ABC0BFF3E36E2F97C85EAA65A225A62055"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Datos/AURA.Datos.csproj",
+      "bytes": 645,
+      "sha256": "30246C93D93CCA7413FA54EEC80797FE3B9DEB67EE10B6F55B2B112D5C13D7BB"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Datos/AuraDataContext.cs",
+      "bytes": 1961,
+      "sha256": "F03CDA5C9826BF3841CB424EE197C764A393923ABEAB88A586B1E64622162F8C"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Datos/CalendarioFilas.cs",
+      "bytes": 2706,
+      "sha256": "4300CCB31C73EEDD3895564A9001D5A6DDA6204F18E6C5E30A8260D51BB5E6E8"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Datos/CalendarioSql.cs",
+      "bytes": 3190,
+      "sha256": "5674D46016A355D45F77D82BD65882C98B14115C68E313A3F21094006672328D"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Datos/DemoTransaccion.cs",
+      "bytes": 1597,
+      "sha256": "4C8EDD0072D2123D972C6527DAB3A34AEBED1155359F4DE05D247DCF5BD5DBF5"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Datos/FutSql.cs",
+      "bytes": 4158,
+      "sha256": "4443EC4C1CAAF653718A29BBE36EA55AD74ED99C34E5677343C59DC80873B58B"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Datos/Identidad.cs",
+      "bytes": 1822,
+      "sha256": "D6E038D0EE79D3F1F45350602F342E5E6F393A12857C29AEF1C9DA2EAD6691A6"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Datos/NominaSql.cs",
+      "bytes": 2504,
+      "sha256": "E29737CEA1AD723EB6CE5B0A43646F25D36AC60C05CC1806A9B9F1767D310F2F"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Datos/RegistroSql.cs",
+      "bytes": 2447,
+      "sha256": "0B864E6F8B4E5209618DA02BAC44062B3CA15932A1E23C2BBC9ECAC9B8BA95FF"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Datos/ReportesSql.cs",
+      "bytes": 3500,
+      "sha256": "6075C7E1F3E1764CB94DD5D746EEAA3015ECAE464D5EAD98AA02C9CE61562289"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Datos/UnidadesSql.cs",
+      "bytes": 3490,
+      "sha256": "C63E08FBC6C7FC5133B491525E35BE5EE94D3EA5F663E2F5AFC84699F5AD57B6"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Entidades/Administracion.cs",
+      "bytes": 1948,
+      "sha256": "C0E35931151A6CD327EDE7F4E57415F8AB384469ADEB50A5C45D93F04F52CCA3"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Entidades/AURA.Entidades.csproj",
+      "bytes": 127,
+      "sha256": "49DE3AE7DFACD8BA237098DD082CB9033B36254C46D707D77942D89706815FE6"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Entidades/Calendario.cs",
+      "bytes": 1211,
+      "sha256": "6D2121B0CA8F09DE141FF29626E3DB015FCD63003AF8AF566322CCB139229F4E"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Entidades/EstudianteMatriculado.cs",
+      "bytes": 1159,
+      "sha256": "747A5D7298755A9D739AD7EE63764D800D42E487A9DCF027A767E3257066A900"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Entidades/Marca.cs",
+      "bytes": 165,
+      "sha256": "C0B4905D3122AB4B465A0A66961C96E314C09C0336D190960908DA6E41925993"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Entidades/UnidadDidactica.cs",
+      "bytes": 160,
+      "sha256": "5F8EE7ECEB21416223888AE5D8585AC8F59C629290632C0FD3BBC1EEDCC8D859"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Negocio/AURA.Negocio.csproj",
+      "bytes": 231,
+      "sha256": "7AE6E3DEB2886E4A37112907E799C8E4F2E8A4C6ACCFB75E29C7FB3FABB56AD7"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Negocio/ConsultaDocente.cs",
+      "bytes": 1670,
+      "sha256": "08ECAB5A42D9BED8C159C556A7F703A7B8352B949BA95BA72C30B373DD2C2AE7"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Negocio/PanelAlumno.cs",
+      "bytes": 1263,
+      "sha256": "B887736962BF8077ABC042405C9A0AE8A5A19E0CC8FEA16DA6F0FC507FCC04E3"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Negocio/RegistroManual.cs",
+      "bytes": 2103,
+      "sha256": "51FE7C9A0008B2C562F2AA6B33B1C54641E996796A956A375B9D5EA94E839327"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Negocio/RelojLima.cs",
+      "bytes": 385,
+      "sha256": "76F09C64CE94D8CD0150E47C38EC5DBDC7DC96A9E9B34696DDDE3D9F850FAD20"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Negocio/Reporte.cs",
+      "bytes": 2529,
+      "sha256": "AF71973A10912BA16F12B38934608C372C62ED23BD3DB49607CD460C03F7BF00"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.NET.sln",
+      "bytes": 2977,
+      "sha256": "E49C0BAC1FAD9185EFB27FF9DD60543DECA77F7861D759CC88ABD025BBBD0CE2"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/App_Start/RouteConfig.cs",
+      "bytes": 2639,
+      "sha256": "B60E1EED36AAE43D6AFF62074D5275C6B202F8D7418405195F93612FD3A49A81"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/AURA.Presentacion.csproj",
+      "bytes": 4763,
+      "sha256": "DB9D6CB16CEFAE54201C1EF3A7DF47BBBB6289EBDF8F671CCFE048E9C4D95EC9"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/ClosedXML-LICENSE.txt",
+      "bytes": 1066,
+      "sha256": "3071658FBA9A054EDCE74E756314BA926FE3FFE5C6622F209D21A0C8F1D2A99E"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Content/admin.css",
+      "bytes": 2536,
+      "sha256": "C0B512785550A4601EA80A344E1D71CA8F5A3361ACF1D488CE1731B40EB53EC5"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Content/alumno.css",
+      "bytes": 2417,
+      "sha256": "58E4BB6C524D9961873976DB5BBEF38B3422314CCE1F3156F1F09CBB547F5FED"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Content/aura.css",
+      "bytes": 3703,
+      "sha256": "F9F762781A30064577A36FDB6E84B2C72F043F051F2CF85A8597DAEA2D52C928"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Content/fut.css",
+      "bytes": 1200,
+      "sha256": "8CA57AA47724BD833696FA5B1D1314A2493F9E0CEEC67E9CE54F5B4A4A98E018"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Content/logo.png",
+      "bytes": 1706355,
+      "sha256": "47034C904C4EFD2E2F10E26292F0956EE62846318058067E16952C0685CCEE7E"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Content/panel.css",
+      "bytes": 6764,
+      "sha256": "FBEB5E86EEF37EDE8BBA29E40071F54C7512C00DB7884EFE0605435FE6CA15E0"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Content/reportes.css",
+      "bytes": 2034,
+      "sha256": "676F4C692B4080F7E789ACB8BBDA0A8DA265D2B7C69C85D5ECEE1E91E46226AE"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Controllers/AcademiaController.cs",
+      "bytes": 4249,
+      "sha256": "DED1B607047BF706EF7D9261656943109EC4BF2AC3E8B73B9DA5BD5918947F92"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Controllers/AdminController.cs",
+      "bytes": 5212,
+      "sha256": "F96DD9D1035AE012719720B321C5633782735C1219833C02F3D7DD6589A5C051"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Controllers/AlumnoController.cs",
+      "bytes": 1903,
+      "sha256": "EE626D6AE6B4B90EAC5C441D49DE538D5ECDA3DA077D76123180BE83DE5817D0"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Controllers/CuentaController.cs",
+      "bytes": 4395,
+      "sha256": "40F65C1236869036F6AE14D5EF01BAC809AC5B57B012239359C0D9132AB9780F"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Controllers/FutController.cs",
+      "bytes": 6559,
+      "sha256": "7C672ADD5710CD6A56DC0B127DFA1384A4B84B2BA53850E0359E5192F2C724EA"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Controllers/MisUnidadesController.cs",
+      "bytes": 2639,
+      "sha256": "6ACE24EEC1151478691F0D4B074B53EFB98095E42B4FFE80936BC85FE20DEA5C"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Controllers/ReportesController.cs",
+      "bytes": 4979,
+      "sha256": "A856E429893A7044FAEE49B4E41E0489105F33DB9675703C51F64AC4DE3577DF"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Controllers/UnidadesController.cs",
+      "bytes": 6310,
+      "sha256": "95176448FAFA84DA7637D243DEEF8E41E4FD62ADDE04E513E58E0FBD4632EC8D"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/ExcelSemanal.cs",
+      "bytes": 8619,
+      "sha256": "4563B3ACCDAB737DECF84E67D151F799F1D4FB8D90AA77CD485412323D45594C"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Global.asax",
+      "bytes": 77,
+      "sha256": "8504BC66F4D7FD30F2580F1CC3372B432FC9F9242515E62BC7818A56D4867506"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Models/Academia.cs",
+      "bytes": 422,
+      "sha256": "E2346C458CC01E9B3C5B9A0A62E3B5274F3681A94E6E335E16405197B99615C3"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Models/LoginViewModel.cs",
+      "bytes": 223,
+      "sha256": "BF15D3F22BC04634A306706073C82ED90AA8649CC44241BCD2A758930E60D198"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/MvcApplication.cs",
+      "bytes": 779,
+      "sha256": "9B964B8561B4CD0D6B6B5BFE736BB7CDE42B3476BA99D158E2F315CCB508E139"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Properties/PublishProfiles/Windows.pubxml",
+      "bytes": 354,
+      "sha256": "4B94ADAB7E9C49DE9C5F368060D0B2CEF161AA282AF678FDB1D482C8E75A51A5"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Scripts/alumno.js",
+      "bytes": 471,
+      "sha256": "728AECCD9D20DEBE4F691D6B2BA94D8604830B30791DDDD6E1F66DA47839247A"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Scripts/fut.js",
+      "bytes": 654,
+      "sha256": "1F6E8A3F8079690AA5EEFA69DC64280F0C5083705AE19AF75291CDFFE5B60DE9"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Scripts/login.js",
+      "bytes": 503,
+      "sha256": "8066F4EBF23D73176C39F55F8DEEB0566FEE234599C5A6515EBA3435674DE318"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Scripts/mis-unidades.js",
+      "bytes": 2131,
+      "sha256": "D16FF167BE05F4B98D4C91999DCBCD26C96890CEEFB9FBFF9E6D56D3C5914B21"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Scripts/panel.js",
+      "bytes": 3765,
+      "sha256": "6737A757862D17C6C3A874414793CEB61F5E70E25BB6E69BF6A4DDA44563B32E"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Startup.cs",
+      "bytes": 5790,
+      "sha256": "9EE2AD209FF7D9C064FF33E78B2ED286CD2AC16B583421D21B1E434E2D7BB812"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Views/Academia/Acceso.cshtml",
+      "bytes": 1118,
+      "sha256": "A7D142B92A2BC8844D755EB64921158B11F0E303F0AA1CC4F4DFC8F2114B4ECE"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Views/Academia/Index.cshtml",
+      "bytes": 5508,
+      "sha256": "704C17DF74077095915DA27885905FDFC443F8BC769AFC06FCE32A2891F33277"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Views/Admin/Error.cshtml",
+      "bytes": 495,
+      "sha256": "CC01036EEB7D310537387DC87283CEA01AD79EEC02F46DAD34E75A50D540B061"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Views/Admin/Index.cshtml",
+      "bytes": 7741,
+      "sha256": "9299E1B3B3F482B34842EC80E67A73C3D218EF4DEC64E3BFC4A0AB60E96B39FA"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Views/Alumno/Error.cshtml",
+      "bytes": 476,
+      "sha256": "43C2B49F6A132EEDF2D4CF23A3E4E2714D02877774C09B1626866BC52C6AF986"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Views/Alumno/Index.cshtml",
+      "bytes": 8692,
+      "sha256": "9B1D0F433F0A3CBCE2C4F7E816758DC449F6BCC864D493E681780DE9E8628CF2"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Views/Cuenta/Login.cshtml",
+      "bytes": 2266,
+      "sha256": "C1169D92273AB12369EB480DEC8F41DC2A3208DC798DF3E928EB464BDA47147F"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Views/Fut/Index.cshtml",
+      "bytes": 4172,
+      "sha256": "4F196EFB0F3F4E5644DDD84E6C14A687929DF090D3D3CB301D06EC753B3700C7"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Views/Reportes/Index.cshtml",
+      "bytes": 8756,
+      "sha256": "FD563A8D167B90AA5BB00941CE2D6A82F4437534D0506B87BB40CD5607BEA3D3"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Views/Unidades/Error.cshtml",
+      "bytes": 509,
+      "sha256": "E6CCF8544802483E28C0996DB84C2C964FDD66BEC52D30899ADACFAC94290ACC"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Views/Unidades/Index.cshtml",
+      "bytes": 13920,
+      "sha256": "8168F5D88F22F905AFE47D6425561F37AA7A22D85BF450B4F03EDA257DDF8DD0"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Views/Web.config",
+      "bytes": 1351,
+      "sha256": "0052550938F3D073862AF6C86E5F83A8E15239BDF7A589726DA4510DF1F6B69C"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Web.config",
+      "bytes": 3106,
+      "sha256": "CBB62B808B3566EAAD990A5EC9B3EF3628987C437D7C2865280F5F76F6BC8A59"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Presentacion/Web.Release.config",
+      "bytes": 429,
+      "sha256": "EFFD6E5C1A9DD9F05FA3DE0923BF180D576EABC4B1BA71B8FC032D6DCC60D94C"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/Academia.ps1",
+      "bytes": 3456,
+      "sha256": "D40F837525B48555D04D4C060AF77D421151590F5711FF6EBAD89365619D4996"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/AcademiaSql.ps1",
+      "bytes": 4472,
+      "sha256": "D4CB35BD49D720CBDFCB65BDFF022370813C0331D3F262B20C871D28090003F2"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/Alumno.ps1",
+      "bytes": 4366,
+      "sha256": "6D39B89FA6BA6054671B69D071727B83C268977CDF2E907469B2E234D906A766"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/Api.ps1",
+      "bytes": 1801,
+      "sha256": "6976D55C64D7C13E058325C5BD25F2C104815EC5366BA770E93CB4AA8BBDFECF"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/AURA.Pruebas.csproj",
+      "bytes": 628,
+      "sha256": "0263A4EE627C84F9D8A8027697CDEF2CED8D7201FD3AA47CFFB04A626F625914"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/CasosRegistro.ps1",
+      "bytes": 12430,
+      "sha256": "3D9CB7FF5C2D8E67BBDA7E7FABA8EAD98E79D8309521FE12F9FAD22AB14FB2F8"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/Consumidor.cjs",
+      "bytes": 1608,
+      "sha256": "9C35CD8825EB4662A1BEBB54DFBEAF7E5C95A62FB397559AD4F1F6F07531A417"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/Cuentas.cs",
+      "bytes": 4810,
+      "sha256": "CB3A015483EC6BCA68E73BD185BD396CBFD35E2446E4055D8B70CCAB32C6FC06"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/Demo61.ps1",
+      "bytes": 5173,
+      "sha256": "5BF00453CEBAB2DFBF0F53CD491728D23BDE3D11C831B539EB90898B3A26EBC5"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/Empaquetar.ps1",
+      "bytes": 1466,
+      "sha256": "02E6A126913715A52574A5A13A2F69414694CED45682ECD785B4296CE7971919"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/EnsayoRegistro.ps1",
+      "bytes": 5339,
+      "sha256": "38EE7D89CE8BA58FECF86DC51742C56663CC853925CA77C5E8713BB6D0A298D5"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/Fut.ps1",
+      "bytes": 7497,
+      "sha256": "63125EF17E8C91A77D384249476276071BE041A264753EC7C5C98F278BF1FDD9"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/Gestion.sql",
+      "bytes": 1813,
+      "sha256": "18AC24684C8E398009F6CDA59A432757FC43142DE33FB4D657F42BE51DB229A8"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/IIS.ps1",
+      "bytes": 16485,
+      "sha256": "842E6EB4107EF8FA73F9D089F4509428BB6C957B236FECF5D8EE502200EEF99D"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/IniciarAcademia.ps1",
+      "bytes": 5008,
+      "sha256": "831F0953B357A9702CC438719D019D0219AC361DD3B2AD3F60794937B592E5FE"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/PermisosAcademia.sql",
+      "bytes": 1265,
+      "sha256": "64378F88F399F53209C6EDD4D9A5AA461307C2B14353A181417C9E7489DCAC9E"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/Preproduccion.cjs",
+      "bytes": 8422,
+      "sha256": "85622C608EA7A59DEB4B1C8A7E5ED7629F862B34FEA7830DD66978E781E40A03"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/Preproduccion.ps1",
+      "bytes": 4851,
+      "sha256": "2481D49E4A3D546818D19ECE6611CDB8EA2346547244894D615358C2E6E69CBE"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/Program.cs",
+      "bytes": 12709,
+      "sha256": "5D24B96B6271132D58F4FB921705073A688DFD9774CAED03C1B93ED676904881"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/Publicacion.ps1",
+      "bytes": 1528,
+      "sha256": "576AC587D283EB66CD5A1093B2D9834204030D3F1A9589E583F5337653166833"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/Reportes.ps1",
+      "bytes": 4995,
+      "sha256": "B4229466AB68B5CCC14AC949C5EDB94515D1D637F4FBA62EA84D73A5C9E3C7FC"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/AURA.Pruebas/ValidarExcel8.ps1",
+      "bytes": 1089,
+      "sha256": "0AC74770F6DE6ED765F025A25194AA5FBE437CCE097CBBBB7C2536217ACD20D6"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/BaseDatos/001_Identity.sql",
+      "bytes": 1981,
+      "sha256": "969DA7193B1B0E085313F7E2F3B1E28336ACF219B21AE9B2FBE071D0251F6232"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/BaseDatos/002_Calendario.sql",
+      "bytes": 2576,
+      "sha256": "EFA825014A3EE41A6509557076FA5D32A4500F3365E529D5290E9ACA69631610"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/BaseDatos/003_Demo.sql",
+      "bytes": 1800,
+      "sha256": "E0774C3946027540A0959683F8E609436940C344DBDA8BCCDBF80C664021762E"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/BaseDatos/004_Matriculas.sql",
+      "bytes": 1479,
+      "sha256": "7272A3FF479A5658D42F452E86116753CD42C0A8627364E9CA99787877B93862"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/BaseDatos/005_DemoMatriculas.sql",
+      "bytes": 2003,
+      "sha256": "6F75F0C38D6DFC70AFD8DE79A4AA1D7B0087449C29F8E28AD75C032F64C5877F"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/BaseDatos/006_Asistencias.sql",
+      "bytes": 8233,
+      "sha256": "C1C399E137E0B2D0ED5B3C3DF11673B1E0CC39E5A0C305FC19240C923E112157"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/BaseDatos/007_Reportes.sql",
+      "bytes": 5415,
+      "sha256": "3F46885F8E2CF55EEC4DAA5B5C6C574E4A75DE5DC0F5334199AF79B805886D95"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/BaseDatos/008_Alumno.sql",
+      "bytes": 2213,
+      "sha256": "D9C1B2AC7ECC7E7939D46CF98DFA9EC99C8EB89DD1949B0D1C04F7EA07C78217"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/BaseDatos/009_Fut.sql",
+      "bytes": 8380,
+      "sha256": "914AF43387F48042F38F1900DE32252D7B0993D4C9F5141A38173651B09091A3"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/BaseDatos/010_Gestion.sql",
+      "bytes": 2681,
+      "sha256": "4C2C36A701082D9D85E3FFD22BC5C6F495864C5E347CDA9BE25808B421BA8016"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/BaseDatos/011_Permisos.sql",
+      "bytes": 618,
+      "sha256": "860D77C28B3AE304B0F85654962A69D9362EB5B0AD86C6969EBFFE889712D69B"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/BaseDatos/012_Academia.sql",
+      "bytes": 14924,
+      "sha256": "63F28CC6980AE532529775BD9DFEF1643B23602116282A14982CAAADE74191B4"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/BaseDatos/013_Control.sql",
+      "bytes": 1125,
+      "sha256": "0A5383DF1338E40968F0D318A68E2A092EFDB400D3C01CD05B2D60170906DB00"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/BaseDatos/Actualizar.ps1",
+      "bytes": 2354,
+      "sha256": "630A33F76852052631653B3CD7CFAA42F3347373DE862D112DE6665D34CFBB66"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/BaseDatos/AplicarReportes.ps1",
+      "bytes": 1827,
+      "sha256": "4F74AD779E0735ABB8FCD8FB677B2EE2C83426B6A110E21BF143127380BE3A28"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/BaseDatos/Aprovisionar.ps1",
+      "bytes": 1214,
+      "sha256": "D59963128D9475CCE73061E8B525236E11DB61D23FC9D725C0AC22D2BD7F769D"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/BaseDatos/Esquema.sql",
+      "bytes": 965,
+      "sha256": "8D188D7EE50EDBF19628B2550B48569A7D54B22A0CE7097850AA3480E594FCBF"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/BaseDatos/Inicializar.ps1",
+      "bytes": 1697,
+      "sha256": "D92EAB893EA846A2CFF6F49555D0A930EDA6A38999EE1868493FC4F0BBE814F7"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/DEMO-6.1.md",
+      "bytes": 7581,
+      "sha256": "B2B0629126F30775238545476A5C566F2984FE204ED7537B50446B3421397C9A"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/Demo/Crear.ps1",
+      "bytes": 1567,
+      "sha256": "456232ECFBE8F0FEA92748BD1973071F09ACBE2F38DA46A2B502432C9D8B9777"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/Demo/Historia.sql",
+      "bytes": 5578,
+      "sha256": "BF8B3F9E7BFA21B3EC50BEC8367A17E521CC6D9215157404FC67DDA6FDA608D1"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/Demo/Hoy.sql",
+      "bytes": 2052,
+      "sha256": "BAB7E8875271386DABD42DB211237A0B4DEE2C461CB075928E115F6A63E23ABD"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/Demo/Huella.sql",
+      "bytes": 987,
+      "sha256": "C77E68325DCC8088511A3B786DE21F0D3F233639F670C4A56DCAC6592C46019E"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/Demo/Iniciar.ps1",
+      "bytes": 3057,
+      "sha256": "C1D467616D6B37600DD34C317E79A60FA11FEF6D7736CFD3A744A10175B6C112"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/Demo/Sitio.ps1",
+      "bytes": 1574,
+      "sha256": "B8C6AD784943EEA0F105F70E2C7E91A994A9675A818CD017865AB5E8EA40F2B7"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/Demo/Verificar.ps1",
+      "bytes": 1815,
+      "sha256": "2DD2CB3AD111400B7B6EEDCA917CB71696EBC6184E504F2131A3E2EBA1EA72A8"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/ENTREGA.md",
+      "bytes": 7664,
+      "sha256": "790C046F907F5B62C27C87A83656BF93CBE7672B7DA34195E0CFAC5276A37451"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/ER-06.md",
+      "bytes": 11010,
+      "sha256": "8F2F23F0180367F0A55467A88B8048D05884B163CFB3AB87DED9DEB738AFF70C"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/ETAPA5.md",
+      "bytes": 4041,
+      "sha256": "310A6EF2CF12EF4F74580B0B51629747B9B2CF784913740896AEBEB2768194D7"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/ORGANIZACION-MVC.md",
+      "bytes": 4789,
+      "sha256": "1E7189DCEB5FF573187554310F81F94DB16F0C7E1209A02FB3E0B948D475EB13"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/PREPRODUCCION.md",
+      "bytes": 13796,
+      "sha256": "9327C831C1301149F90FE7809574A8379828F35702C4BA37F55B18A9404183A0"
+    },
+    {
+      "ruta": "01-CODIGO-FUENTE/README.md",
+      "bytes": 26814,
+      "sha256": "87D86F51116AFAB6EC26DAD64D2EAE45B56F58D9A3BB5D0F8018968DCCE8616C"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/AURA.Datos.dll",
+      "bytes": 124928,
+      "sha256": "89C49C23AED7D579F333C792FD54CD9F110862DF7F1C4FB152BD90E9EAE20570"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/AURA.Entidades.dll",
+      "bytes": 9216,
+      "sha256": "2FD00AC0D6F0931C21714DA04F14EE684E3E96D917721BBB68287F7235A2EAFC"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/AURA.Negocio.dll",
+      "bytes": 12800,
+      "sha256": "7A0A3C11CDCB05FD641DB2F32CEF418FE2D0FD49471894D515FAF714C278D3A8"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/AURA.Presentacion.dll",
+      "bytes": 69632,
+      "sha256": "7552F95AF262C495E9EB9E6BEB061423A61916D56435915DE3E17F04B04784FC"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/BCrypt.Net-Next.dll",
+      "bytes": 23040,
+      "sha256": "762DC09A58AF0EB12DBF453F2289B8D3ED1C882274B066648B9E80AA5D2D81B7"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/ClosedXML.dll",
+      "bytes": 1700352,
+      "sha256": "39D0D66067C39772CE4B308559B62B337CF113090B21E6C268BBC33C6BB50F80"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/ClosedXML.Parser.dll",
+      "bytes": 192000,
+      "sha256": "A7276A119C09A7200ADE269FFD4A4637A82C41C34A56B02D715BE84235F5EF41"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/DocumentFormat.OpenXml.dll",
+      "bytes": 6351712,
+      "sha256": "BB6A988DCC8DC1C73F3CAECCFEEAC63D44FAAC051DA8A8494664A4C69D174200"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/DocumentFormat.OpenXml.Framework.dll",
+      "bytes": 476000,
+      "sha256": "D22ED8044CB3F50B608CDF6D2B0B52B477524A87CEDEE3E9FED332C531E2EA79"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/EntityFramework.dll",
+      "bytes": 4994080,
+      "sha256": "CE25578A749C17A559832340004AC1AF2BF3594B79795AE53F8CAB09999E8FF6"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/EntityFramework.SqlServer.dll",
+      "bytes": 592416,
+      "sha256": "A0DCF975C7E3A1496D8E58CC972210B4CF91193E474D2C868A0869C7643ADE5A"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/ExcelNumberFormat.dll",
+      "bytes": 30208,
+      "sha256": "03CCC71A42833102EF54AE9ECF39D9D62C0491C17359AA37D1D2EF0EC7397D04"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/Microsoft.AspNet.Identity.Core.dll",
+      "bytes": 160192,
+      "sha256": "99B0D1C98C1647EDB3FAEB2FC8217801DFE60FB4D47AD0FEB9B1073484D5E13C"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/Microsoft.AspNet.Identity.EntityFramework.dll",
+      "bytes": 77248,
+      "sha256": "E487014CCCDEF5ED901D13CA12A0369B5466DD358BE96B8C0351876F864EAA79"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/Microsoft.AspNet.Identity.Owin.dll",
+      "bytes": 56728,
+      "sha256": "58FFBBD1701D314EA6595470E6FD11EF232C4B63ADC2B30E373395D8538A5C32"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/Microsoft.Bcl.HashCode.dll",
+      "bytes": 23424,
+      "sha256": "76B1260CE747A317E9B514433B89A81B038411FCABDDC6F9C7DBABB0742D8B81"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/Microsoft.Owin.dll",
+      "bytes": 123424,
+      "sha256": "19ABC19B65350F42E5D33945EF53A86EE65E7521C658C963B1D91499B63D6802"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/Microsoft.Owin.Host.SystemWeb.dll",
+      "bytes": 161864,
+      "sha256": "2A4D5C80DD009CB88FB1FC633C7346F35D8C07F014DD6A75E749CB5DD4D28F13"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/Microsoft.Owin.Security.Cookies.dll",
+      "bytes": 44600,
+      "sha256": "E9A9BDB4FA207AB0D97593678960CFDAB64505FFD171CDF5160F3BAF3462C702"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/Microsoft.Owin.Security.dll",
+      "bytes": 66080,
+      "sha256": "75C3B42CA80CB976440D7A44EBFB6EA94377AC853D5F2D7204AB150CB1F6F4FC"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/Microsoft.Owin.Security.OAuth.dll",
+      "bytes": 77488,
+      "sha256": "EF735133488C79D02DEFC09258B9FA785A37F8885385536028A9DAAA1B4DE3ED"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/Microsoft.Web.Infrastructure.dll",
+      "bytes": 45416,
+      "sha256": "FE18F4259C947C1FD6D74F1827370E72D7AD09AEFB4B720AF227333583E0169F"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/Newtonsoft.Json.dll",
+      "bytes": 711952,
+      "sha256": "E1E27AF7B07EEEDF5CE71A9255F0422816A6FC5849A483C6714E1B472044FA9D"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/Owin.dll",
+      "bytes": 4608,
+      "sha256": "7FEDC19BF6C18A0F9629E90040D38DAFD69B62EF46BAADB3A079071A53EF5619"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/RBush.dll",
+      "bytes": 58880,
+      "sha256": "1BD688A5E886D4BC0785A943A82C7F77B8E28799E0749D9B27E75E989B39466C"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/SixLabors.Fonts.dll",
+      "bytes": 1142272,
+      "sha256": "3D811D1C37A1F0E17F365F00603029EB53E240526537E2CD99FE4227AABF36AA"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/System.Buffers.dll",
+      "bytes": 20856,
+      "sha256": "ACCCCFBE45D9F08FFEED9916E37B33E98C65BE012CFFF6E7FA7B67210CE1FEFB"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/System.Memory.dll",
+      "bytes": 142240,
+      "sha256": "BF3FB84664F4097F1A8A9BC71A51DCF8CF1A905D4080A4D290DA1730866E856F"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/System.Net.Http.Formatting.dll",
+      "bytes": 179680,
+      "sha256": "00664130B963ACE5F1243AE4786926EA81BC181086FC7149D6123567C304D35B"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/System.Numerics.Vectors.dll",
+      "bytes": 115856,
+      "sha256": "1D3EF8698281E7CF7371D1554AFEF5872B39F96C26DA772210A33DA041BA1183"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/System.Runtime.CompilerServices.Unsafe.dll",
+      "bytes": 16968,
+      "sha256": "92D535DD1653250DA662C3A5B92943C8030651176C81A509CD74E2B4BEC26CFF"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/System.Web.Helpers.dll",
+      "bytes": 138200,
+      "sha256": "90E1D71B1C2D1613395DF0C226E159A30A2B8D8795AE82D72EEC3E138101BDDC"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/System.Web.Http.dll",
+      "bytes": 456168,
+      "sha256": "142FCBDF637EB89C4A5ED90B43A1B81317091F9A42D464D916344EF683CDA674"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/System.Web.Http.WebHost.dll",
+      "bytes": 80360,
+      "sha256": "4CE456C7F992B46BDF99D03D599EC46C3C7DEC4EB62C957F176139225C223998"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/System.Web.Mvc.dll",
+      "bytes": 549336,
+      "sha256": "D4072EF03693A6544A4838083A2CAB2AEB7997D593378ADC5DA3CE52913E8F62"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/System.Web.Razor.dll",
+      "bytes": 264680,
+      "sha256": "0A66030AFDA0C793EE7A955DCF9A89BD94625B907E2B9E063EF1192A14FA1964"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/System.Web.WebPages.Deployment.dll",
+      "bytes": 44008,
+      "sha256": "63421258E8921126AFFB7129BA37F8FBDE108E435343663FF941396CA1615B2D"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/System.Web.WebPages.dll",
+      "bytes": 207336,
+      "sha256": "13B6BCAF3BC39CCE563D78264B261D1EED3D719DFDCF84991B69FCDBE3DFD458"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/bin/System.Web.WebPages.Razor.dll",
+      "bytes": 41960,
+      "sha256": "FCAEFE91C8315A52ABAC5103AB6C21B12A01272FB632851720ADD7565A06E158"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/ClosedXML-LICENSE.txt",
+      "bytes": 1066,
+      "sha256": "3071658FBA9A054EDCE74E756314BA926FE3FFE5C6622F209D21A0C8F1D2A99E"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Content/admin.css",
+      "bytes": 2536,
+      "sha256": "C0B512785550A4601EA80A344E1D71CA8F5A3361ACF1D488CE1731B40EB53EC5"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Content/alumno.css",
+      "bytes": 2417,
+      "sha256": "58E4BB6C524D9961873976DB5BBEF38B3422314CCE1F3156F1F09CBB547F5FED"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Content/aura.css",
+      "bytes": 3703,
+      "sha256": "F9F762781A30064577A36FDB6E84B2C72F043F051F2CF85A8597DAEA2D52C928"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Content/fut.css",
+      "bytes": 1200,
+      "sha256": "8CA57AA47724BD833696FA5B1D1314A2493F9E0CEEC67E9CE54F5B4A4A98E018"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Content/logo.png",
+      "bytes": 1706355,
+      "sha256": "47034C904C4EFD2E2F10E26292F0956EE62846318058067E16952C0685CCEE7E"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Content/panel.css",
+      "bytes": 6764,
+      "sha256": "FBEB5E86EEF37EDE8BBA29E40071F54C7512C00DB7884EFE0605435FE6CA15E0"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Content/reportes.css",
+      "bytes": 2034,
+      "sha256": "676F4C692B4080F7E789ACB8BBDA0A8DA265D2B7C69C85D5ECEE1E91E46226AE"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Global.asax",
+      "bytes": 77,
+      "sha256": "8504BC66F4D7FD30F2580F1CC3372B432FC9F9242515E62BC7818A56D4867506"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Scripts/alumno.js",
+      "bytes": 471,
+      "sha256": "728AECCD9D20DEBE4F691D6B2BA94D8604830B30791DDDD6E1F66DA47839247A"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Scripts/fut.js",
+      "bytes": 654,
+      "sha256": "1F6E8A3F8079690AA5EEFA69DC64280F0C5083705AE19AF75291CDFFE5B60DE9"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Scripts/login.js",
+      "bytes": 503,
+      "sha256": "8066F4EBF23D73176C39F55F8DEEB0566FEE234599C5A6515EBA3435674DE318"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Scripts/mis-unidades.js",
+      "bytes": 2131,
+      "sha256": "D16FF167BE05F4B98D4C91999DCBCD26C96890CEEFB9FBFF9E6D56D3C5914B21"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Scripts/panel.js",
+      "bytes": 3765,
+      "sha256": "6737A757862D17C6C3A874414793CEB61F5E70E25BB6E69BF6A4DDA44563B32E"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Views/Academia/Acceso.cshtml",
+      "bytes": 1118,
+      "sha256": "A7D142B92A2BC8844D755EB64921158B11F0E303F0AA1CC4F4DFC8F2114B4ECE"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Views/Academia/Index.cshtml",
+      "bytes": 5508,
+      "sha256": "704C17DF74077095915DA27885905FDFC443F8BC769AFC06FCE32A2891F33277"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Views/Admin/Error.cshtml",
+      "bytes": 495,
+      "sha256": "CC01036EEB7D310537387DC87283CEA01AD79EEC02F46DAD34E75A50D540B061"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Views/Admin/Index.cshtml",
+      "bytes": 7741,
+      "sha256": "9299E1B3B3F482B34842EC80E67A73C3D218EF4DEC64E3BFC4A0AB60E96B39FA"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Views/Alumno/Error.cshtml",
+      "bytes": 476,
+      "sha256": "43C2B49F6A132EEDF2D4CF23A3E4E2714D02877774C09B1626866BC52C6AF986"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Views/Alumno/Index.cshtml",
+      "bytes": 8692,
+      "sha256": "9B1D0F433F0A3CBCE2C4F7E816758DC449F6BCC864D493E681780DE9E8628CF2"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Views/Cuenta/Login.cshtml",
+      "bytes": 2266,
+      "sha256": "C1169D92273AB12369EB480DEC8F41DC2A3208DC798DF3E928EB464BDA47147F"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Views/Fut/Index.cshtml",
+      "bytes": 4172,
+      "sha256": "4F196EFB0F3F4E5644DDD84E6C14A687929DF090D3D3CB301D06EC753B3700C7"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Views/Reportes/Index.cshtml",
+      "bytes": 8756,
+      "sha256": "FD563A8D167B90AA5BB00941CE2D6A82F4437534D0506B87BB40CD5607BEA3D3"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Views/Unidades/Error.cshtml",
+      "bytes": 509,
+      "sha256": "E6CCF8544802483E28C0996DB84C2C964FDD66BEC52D30899ADACFAC94290ACC"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Views/Unidades/Index.cshtml",
+      "bytes": 13920,
+      "sha256": "8168F5D88F22F905AFE47D6425561F37AA7A22D85BF450B4F03EDA257DDF8DD0"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Views/Web.config",
+      "bytes": 1351,
+      "sha256": "0052550938F3D073862AF6C86E5F83A8E15239BDF7A589726DA4510DF1F6B69C"
+    },
+    {
+      "ruta": "02-APLICACION-WEB/Web.config",
+      "bytes": 3077,
+      "sha256": "ECC287CEB58D13B48177A145D5DF74B5251EB8232934F9B5263721646548CA27"
+    },
+    {
+      "ruta": "03-BASE-DE-DATOS/000_Inicial.sql",
+      "bytes": 601,
+      "sha256": "9A10035B19F89197C8908FDC576D8C9CBBAC5B5DF900CCD85EDFB4F34396F852"
+    },
+    {
+      "ruta": "03-BASE-DE-DATOS/001_Identity.sql",
+      "bytes": 1981,
+      "sha256": "969DA7193B1B0E085313F7E2F3B1E28336ACF219B21AE9B2FBE071D0251F6232"
+    },
+    {
+      "ruta": "03-BASE-DE-DATOS/002_Calendario.sql",
+      "bytes": 2576,
+      "sha256": "EFA825014A3EE41A6509557076FA5D32A4500F3365E529D5290E9ACA69631610"
+    },
+    {
+      "ruta": "03-BASE-DE-DATOS/003_Demo.sql",
+      "bytes": 1800,
+      "sha256": "E0774C3946027540A0959683F8E609436940C344DBDA8BCCDBF80C664021762E"
+    },
+    {
+      "ruta": "03-BASE-DE-DATOS/004_Matriculas.sql",
+      "bytes": 1479,
+      "sha256": "7272A3FF479A5658D42F452E86116753CD42C0A8627364E9CA99787877B93862"
+    },
+    {
+      "ruta": "03-BASE-DE-DATOS/005_DemoMatriculas.sql",
+      "bytes": 2003,
+      "sha256": "6F75F0C38D6DFC70AFD8DE79A4AA1D7B0087449C29F8E28AD75C032F64C5877F"
+    },
+    {
+      "ruta": "03-BASE-DE-DATOS/006_Asistencias.sql",
+      "bytes": 8233,
+      "sha256": "C1C399E137E0B2D0ED5B3C3DF11673B1E0CC39E5A0C305FC19240C923E112157"
+    },
+    {
+      "ruta": "03-BASE-DE-DATOS/007_Reportes.sql",
+      "bytes": 5415,
+      "sha256": "3F46885F8E2CF55EEC4DAA5B5C6C574E4A75DE5DC0F5334199AF79B805886D95"
+    },
+    {
+      "ruta": "03-BASE-DE-DATOS/008_Alumno.sql",
+      "bytes": 2213,
+      "sha256": "D9C1B2AC7ECC7E7939D46CF98DFA9EC99C8EB89DD1949B0D1C04F7EA07C78217"
+    },
+    {
+      "ruta": "03-BASE-DE-DATOS/009_Fut.sql",
+      "bytes": 8380,
+      "sha256": "914AF43387F48042F38F1900DE32252D7B0993D4C9F5141A38173651B09091A3"
+    },
+    {
+      "ruta": "03-BASE-DE-DATOS/010_Gestion.sql",
+      "bytes": 2681,
+      "sha256": "4C2C36A701082D9D85E3FFD22BC5C6F495864C5E347CDA9BE25808B421BA8016"
+    },
+    {
+      "ruta": "03-BASE-DE-DATOS/011_Permisos.sql",
+      "bytes": 618,
+      "sha256": "860D77C28B3AE304B0F85654962A69D9362EB5B0AD86C6969EBFFE889712D69B"
+    },
+    {
+      "ruta": "03-BASE-DE-DATOS/012_Academia.sql",
+      "bytes": 14924,
+      "sha256": "63F28CC6980AE532529775BD9DFEF1643B23602116282A14982CAAADE74191B4"
+    },
+    {
+      "ruta": "03-BASE-DE-DATOS/013_Control.sql",
+      "bytes": 1125,
+      "sha256": "0A5383DF1338E40968F0D318A68E2A092EFDB400D3C01CD05B2D60170906DB00"
+    },
+    {
+      "ruta": "03-BASE-DE-DATOS/Demo012.bak",
+      "bytes": 6410240,
+      "sha256": "EBA2D44F22B49BF1285A1B99AD904702AE3DA9A10B4550F223912FEAF75AB05B"
+    },
+    {
+      "ruta": "03-BASE-DE-DATOS/Esquema.sql",
+      "bytes": 965,
+      "sha256": "8D188D7EE50EDBF19628B2550B48569A7D54B22A0CE7097850AA3480E594FCBF"
+    },
+    {
+      "ruta": "03-BASE-DE-DATOS/InstalarDemo.sql",
+      "bytes": 58142,
+      "sha256": "67C6127D80F8860F18B9625C51677AA0EE2BCE8497373C68EC979045920FC9E8"
+    },
+    {
+      "ruta": "03-BASE-DE-DATOS/Verificar.sql",
+      "bytes": 2004,
+      "sha256": "57B5C457E7EB3F9614255C71F7A9B3D91B25C73D0D73E94F02CD7EDEB69DDE98"
+    },
+    {
+      "ruta": "04-INSTALACION/AdministradorRemoto.ps1",
+      "bytes": 2491,
+      "sha256": "4F36925893FF0957F17BDCEBD684DB1748AD0C82197359FA9CB127B8661C17A8"
+    },
+    {
+      "ruta": "04-INSTALACION/Base.ps1",
+      "bytes": 2079,
+      "sha256": "4C419443B4D0F63A7A5E44D22FC64869CD8140031568406C90C2C612D8AFD397"
+    },
+    {
+      "ruta": "04-INSTALACION/ComprobarSitio.ps1",
+      "bytes": 685,
+      "sha256": "12CCEB97554E6176F74D68F5E4648896539C975E9178EB7F47DE0095179E9993"
+    },
+    {
+      "ruta": "04-INSTALACION/Comun.ps1",
+      "bytes": 1319,
+      "sha256": "D0895C00F38E651264BA7DABCF07F81FF13E24E4A6F2085CD7E333369C27E341"
+    },
+    {
+      "ruta": "04-INSTALACION/Demo.ps1",
+      "bytes": 1341,
+      "sha256": "1368A61CD99991C576C02D75F6A678753ABF70CD53AB72C39A1971E7F26BC8B9"
+    },
+    {
+      "ruta": "04-INSTALACION/PrepararWeb.ps1",
+      "bytes": 1318,
+      "sha256": "0D9C85826663D5AAA706AD93B427DFF4D01AF0AA3586202A38279D4199C30E16"
+    },
+    {
+      "ruta": "04-INSTALACION/PrimerAdministrador.ps1",
+      "bytes": 1754,
+      "sha256": "E17B29A7289BE5488A45A82B14D215D9E66F4731814549E206AEA2B13D67408D"
+    },
+    {
+      "ruta": "04-INSTALACION/Regresion.ps1",
+      "bytes": 965,
+      "sha256": "905729AE9B53F217119BF2A24C377B35CB8DE13C89B666B234FB67C40B52D520"
+    },
+    {
+      "ruta": "04-INSTALACION/Requisitos.ps1",
+      "bytes": 958,
+      "sha256": "F55C51938422A88AB262876555666B58C48EB5A5990F54A8FA8295F87B0542E0"
+    },
+    {
+      "ruta": "04-INSTALACION/Restaurar.ps1",
+      "bytes": 1122,
+      "sha256": "34167BC93BCCF095D173BC069228D2D3816A176D438C1D31135C8F19F6EB368D"
+    },
+    {
+      "ruta": "04-INSTALACION/Revertir.ps1",
+      "bytes": 1445,
+      "sha256": "27247C2DC847311946032CB1019704F4638310DACBD2AB2BE660E38C0668E092"
+    },
+    {
+      "ruta": "04-INSTALACION/ServicioSQL.ps1",
+      "bytes": 1750,
+      "sha256": "F73F4F601A24E78F5DA9BF7460E80F40F3E2E95DD1093F8BB72901422FDC0007"
+    },
+    {
+      "ruta": "04-INSTALACION/SitioIIS.ps1",
+      "bytes": 3039,
+      "sha256": "A4197AB70906105CF6DA975E3C659FC8CFF47E5C28DBEC6F481BCEBEDCE4CAE3"
+    },
+    {
+      "ruta": "04-INSTALACION/ValidarWeb.ps1",
+      "bytes": 1535,
+      "sha256": "F18ED493BA8FA765E63CB5F0A929A44794071DDDA7F10666042268741594246A"
+    },
+    {
+      "ruta": "04-INSTALACION/VerificarEntrega.ps1",
+      "bytes": 677,
+      "sha256": "4F38C5D07351D42FE482A2FF19DF5210BBCA6E229FB550B9965D1B0CFDCAB509"
+    },
+    {
+      "ruta": "04-INSTALACION/VerificarServidor.ps1",
+      "bytes": 1211,
+      "sha256": "8E264DEA6B8013FC98DAAC6FDE849D4D18A05B38879C8B97B2DBB828F96CB94A"
+    },
+    {
+      "ruta": "05-DOCUMENTACION/01-Windows-IIS.md",
+      "bytes": 4797,
+      "sha256": "FF77E4EF0C39CFD587B3DF1B1F02231FC0F5C7187C3176A730517974D31E0410"
+    },
+    {
+      "ruta": "05-DOCUMENTACION/02-SQL.md",
+      "bytes": 3868,
+      "sha256": "DDE1E51E6E03168D0B608A6D6D6D11794767E03D49ED84495F72812C38D2F496"
+    },
+    {
+      "ruta": "05-DOCUMENTACION/03-Tecnico.md",
+      "bytes": 3161,
+      "sha256": "7C964025FC57A973B620833C200349A4C2CDD92B5F7D61DF98F5DC82C21C16B5"
+    },
+    {
+      "ruta": "05-DOCUMENTACION/04-Administrador.md",
+      "bytes": 2545,
+      "sha256": "754FC441747204345F4D50BA99CD24A5DF9F42ED745F1F3797B12038DC22D889"
+    },
+    {
+      "ruta": "05-DOCUMENTACION/05-Docente.md",
+      "bytes": 1435,
+      "sha256": "6E37B6350EFB976C0808993050C67D95D282DAD9DDA2D77ACE26600807F620CD"
+    },
+    {
+      "ruta": "05-DOCUMENTACION/06-Estudiante.md",
+      "bytes": 1326,
+      "sha256": "2BC2909C7574264403D39D5F0456B14D6B6431ECB5976D75533E6C3DA226D1DC"
+    },
+    {
+      "ruta": "05-DOCUMENTACION/07-Respaldos-y-restauracion.md",
+      "bytes": 2802,
+      "sha256": "4F6C94F301392045C78D55095F6EB67276D3CDBA313C89B915B73FB8002A0D9C"
+    },
+    {
+      "ruta": "05-DOCUMENTACION/08-Azure.md",
+      "bytes": 2529,
+      "sha256": "A2ACA85D5D778C19B59F2C6A5CA2AE8BD070559858DF1C089F586823F1142CCC"
+    },
+    {
+      "ruta": "05-DOCUMENTACION/09-Problemas-frecuentes.md",
+      "bytes": 1890,
+      "sha256": "85D93FD78EA420F309E4640EEF24D3121BD0E8B1C2134EA1AD211FF7CCB27CDD"
+    },
+    {
+      "ruta": "06-PRUEBAS/Auditoria.log",
+      "bytes": 350,
+      "sha256": "2B3BC342E807EE94BF7139A440E503F8EA6DD7897CB4DE8611F2F4760A9DA953"
+    },
+    {
+      "ruta": "06-PRUEBAS/Debug.log",
+      "bytes": 486,
+      "sha256": "5F4FB539F3C6FA89351D2FFE93C4F957F55B5ABC424581651F5C0875CC9B0218"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/academia-1366.png",
+      "bytes": 124567,
+      "sha256": "8A37EC9A0C0ED247172D7AD4BE91D297175B11AE500781DE0A8AEDC530B18E0A"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/academia-320.png",
+      "bytes": 56827,
+      "sha256": "572A0B428BD752B9A858EAB74693EAC1E15EED1700DC881704FDC68F5FB4C215"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/academia-375.png",
+      "bytes": 61015,
+      "sha256": "80A5085EEAE525AEFD45843E1BFE43A2F8B86CC1A4E9682BC96488FEFDB567CC"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/academia-768.png",
+      "bytes": 118333,
+      "sha256": "D35EE1F6F6FD1360095C208057C11572F3562AF2EAA553D37B3DEBD49225B7B0"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-1366.png",
+      "bytes": 220337,
+      "sha256": "ADB04A2EA4582966D9B1A22052E467F67FF0D3AF037E1374A950DDA7BD5823CE"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-320.png",
+      "bytes": 128478,
+      "sha256": "405FF49A70FFB20AF1C145FA7048DC2322D92ECA25C42409C04D98842A17917F"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-375.png",
+      "bytes": 135222,
+      "sha256": "F25EAEB5EF3CB288A5F60B982B8327F4B78755E96DE096DBB3D0C8B7E251C9EB"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-768.png",
+      "bytes": 200005,
+      "sha256": "3FE10CA211FEE8CFA7F79564820CD9FB9AE40ADA728587AD8ED2A9BBF74E0076"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-asignaciones-1366.png",
+      "bytes": 129367,
+      "sha256": "59D39FCADD47EE3D9BD94794267F3A2C3DC83767DD98E098685F96CA7BA3FCBA"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-asignaciones-320.png",
+      "bytes": 57373,
+      "sha256": "DBB9C0D010DE73D619A58BCF80D69E1FCABD14C4540F1B7BD71CFEC4841DC46F"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-asignaciones-375.png",
+      "bytes": 60613,
+      "sha256": "D51D7F7878D44813A2DA147F87E19DCF3AD8425E95FADB40220C44774867C5CB"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-asignaciones-768.png",
+      "bytes": 118524,
+      "sha256": "25A67488E48E626A447C984BA48C29251801DEB3A206FC168ADDF1E88F995DDD"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-docentes-1366.png",
+      "bytes": 123001,
+      "sha256": "6E41826582F32190A3BB7E743F72E6A224E9629BEA1E8C71D7A83F7F13620EC2"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-docentes-320.png",
+      "bytes": 51551,
+      "sha256": "6E8DF24B3FC77ECEBE492687858BAE1E5617ED1CD0D9ADD081A25FF4EB216439"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-docentes-375.png",
+      "bytes": 56268,
+      "sha256": "240C1D0DAF71E9F05C82B72710F7F8A3490270CCBAEE5299F5A9F4AA11EB5711"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-docentes-768.png",
+      "bytes": 113102,
+      "sha256": "F10A5B8DA355EC0357F1C1E6A15AA530C62FA63E102E50D634301A001AE11AA5"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-estudiantes-1366.png",
+      "bytes": 133718,
+      "sha256": "8A82078AE8AF8651B03DE8DEB6CD6A64CCDBC2F7997C46B95A5DB4CEA2C751A5"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-estudiantes-320.png",
+      "bytes": 61817,
+      "sha256": "C87B3BF514E571D098323C40A4115C084107BE340DC223A5BB86782ECDE61544"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-estudiantes-375.png",
+      "bytes": 65183,
+      "sha256": "80598EBB613761353D98A955507C7A5655B75109B206EB9F40BB97D213397308"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-estudiantes-768.png",
+      "bytes": 124310,
+      "sha256": "8920B35F4C25D86FAC49B12E21EE2578CDEE931AFE1E1CBBE0290EE309727E6B"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-fut-1366.png",
+      "bytes": 116873,
+      "sha256": "0DD038BD0F3EEAE3BAE7342012024D9827466A0C6EB35E71DFA29BAA2641D271"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-fut-320.png",
+      "bytes": 56105,
+      "sha256": "68107B4843B0ABA5FA0792FD8AD2F7EB93E66D2799F5B3A49D118A36DBC1B5D5"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-fut-375.png",
+      "bytes": 54505,
+      "sha256": "F8F314E2BADCDF6855E5CBB3483A0E372DEB94823540923089426B77BFA0B9ED"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-fut-768.png",
+      "bytes": 105771,
+      "sha256": "119EC300ADF903A22EA6048677669E7ACFCDFF304B0D10AFBA2AB10796C17B3B"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-grupos-1366.png",
+      "bytes": 122377,
+      "sha256": "85E07695B9E3F9D54F024C20CC676DC5522E3C00DAF0BA8C6B007F050EC35CAE"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-grupos-320.png",
+      "bytes": 51650,
+      "sha256": "DC472EE79AD36A426110F25ACBE2CA05DAA7A284F5A6836BF5E668C894552A40"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-grupos-375.png",
+      "bytes": 54892,
+      "sha256": "1462F2661A6AA4F16924FC59C2753B7ABE738C1F1A5FC545D515E08205A3A7FE"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-grupos-768.png",
+      "bytes": 112837,
+      "sha256": "EBB14E4BBE8D71DBFEEDC3A5AB4AAD7390A30528A3ECFF034637DE54BD3C84EF"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-programas-1366.png",
+      "bytes": 124113,
+      "sha256": "586DDB0FD2BE9E278EBC46516658036C66738E6038B8B750CC18D42D0679FFCC"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-programas-320.png",
+      "bytes": 51889,
+      "sha256": "AAE33F4265EB82F5056554CBF70578C947FFE0CCDD7F53F73D6F8E8807AB54DF"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-programas-375.png",
+      "bytes": 55524,
+      "sha256": "7C7126D503F570F8BC6EDAFA2452B9CB938B7BF1D6935E77F7870A58806C18AA"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-programas-768.png",
+      "bytes": 113782,
+      "sha256": "C97F4BD1095E0D686E4A4AA2C92D6FBEE61AD3201616DF8BFFE2CA26116C3E2A"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-reportes-1366.png",
+      "bytes": 123144,
+      "sha256": "2305D64DA08D22E9C2618071AF8DE6A9F06FF7651C873AF27E30781E7398A515"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-reportes-320.png",
+      "bytes": 48664,
+      "sha256": "993DCBD74A12A6E90F06EF7882DC93737DE34A3CD920F4B1E46C2644A2D1E5EB"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-reportes-375.png",
+      "bytes": 52410,
+      "sha256": "460D795C4280C7FAEE5E1128B8CBF7F9B0DE07C9B6538F73C9F9D6E8349DC6DC"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-reportes-768.png",
+      "bytes": 116054,
+      "sha256": "067AEBF3C30F149BB3A50C549D693A13A689B9D59F1B33000657B5C53C02E88C"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-unidades-1366.png",
+      "bytes": 135784,
+      "sha256": "DECBBAE4A4015C98DC45727867E3E3674FDD6790992380E2A5151DBBB28E3617"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-unidades-320.png",
+      "bytes": 63045,
+      "sha256": "EC9BD0E636517AC5CF05F6FA09DC4C6D795D2779C60ABDCB24D4C8C4E449E6D8"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-unidades-375.png",
+      "bytes": 66446,
+      "sha256": "D21052FC931279CE657D7353E420B4C36BB04C1434D310A2192F3D868683B01F"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/admin-unidades-768.png",
+      "bytes": 123874,
+      "sha256": "01FF3861372CA626187BCE4C03EE347829D9DC6BA58D034EC853DEBDE0A4FCAC"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/alertas-1366.png",
+      "bytes": 114471,
+      "sha256": "637645E1E6B4B78F61C61679A17154C838B4C25E588BC2A5E897DDECE6B14478"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/alertas-320.png",
+      "bytes": 52116,
+      "sha256": "F6FBD78DE6FBE7D03399167AA45E9821B50E270C207CFDD8B55B54E68894A1C3"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/alertas-375.png",
+      "bytes": 50901,
+      "sha256": "73DA20EDE528900FD2305C2D18CB4A4C72DBF4B123257577BB645BFFCCC6E32F"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/alertas-768.png",
+      "bytes": 102282,
+      "sha256": "717547C31001D360E0781269FB4060DC8AC18803E5714ABC29123263027B9919"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/api-1366.png",
+      "bytes": 216804,
+      "sha256": "8F5FE898110E65F68BBA47227E14DD5C6E4096DDE648F6015D868E88F565CCFA"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/api-320.png",
+      "bytes": 135556,
+      "sha256": "CC8238410EB275364F3DA5C4072FA792E0DEC5871B923FD259449DFA7C302763"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/api-375.png",
+      "bytes": 131257,
+      "sha256": "36A3DFE32ACC0BDC33B4844661336A1F251333665C128F14860232181D3A052C"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/api-768.png",
+      "bytes": 187851,
+      "sha256": "4DCC00E8172E2A77612895B62DA98BBA960BA26D0C6D205A375F543C72F5B8CA"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/aplicar-fj-1366.png",
+      "bytes": 115177,
+      "sha256": "C070F794B3CA2DB4357109A9C25A92409C0CDCBF09AF821C69289199EDA096E7"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/aplicar-fj-320.png",
+      "bytes": 52615,
+      "sha256": "8AAE01164FAC18025B54513B7DDCA2CD77921A2964A1668489185CF5DE40FB98"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/aplicar-fj-375.png",
+      "bytes": 51306,
+      "sha256": "1C1D35B818738C827AD21AD0ED176D694739BB7A1FBE9CE0139C92463F509058"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/aplicar-fj-768.png",
+      "bytes": 103302,
+      "sha256": "DFCC53040CB73A4EE55EE0BEC73D8060951BE39AF83508DF55F27F63DBDBDAE8"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/asistencias-1366.png",
+      "bytes": 213499,
+      "sha256": "35F6BBFC7E13B3D1141E0C00FDA121AF73B15E484D0D22A9DF12B7616E3E94A7"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/asistencias-320.png",
+      "bytes": 144195,
+      "sha256": "8827FE108A76FC95B52073BCBCA3E59572C17D448037BBADD49DA8AA97A2BB5D"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/asistencias-375.png",
+      "bytes": 154504,
+      "sha256": "37BB960823691D0AAC90FC8F0CC2292DEE916ED819D2E6D9370482BB7966DC79"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/asistencias-768.png",
+      "bytes": 199789,
+      "sha256": "C0E10364FBD8E75B7F6CEF258BB5D119DCB0301D7FD49B278BE31E726D507DBC"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/calendario-1366.png",
+      "bytes": 212135,
+      "sha256": "AFD56EA0A2825ED6C9A252046ED113A0F9AE413B3D4384CB2403EB3E51112FAC"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/calendario-320.png",
+      "bytes": 151602,
+      "sha256": "024B97AC988FECDC7E25C10958673E80B5C8EBAE4B045339F925A832E06CD824"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/calendario-375.png",
+      "bytes": 161150,
+      "sha256": "E159FD4E5AC6C260122118799A85372193F2D551A2ED6C08C61F14EE74AD6CDE"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/calendario-768.png",
+      "bytes": 208862,
+      "sha256": "FB56A9B2580D529BBAC984CD6ADE6F8878AB3F09D938F4C8698799F4508B588F"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/curso-1366.png",
+      "bytes": 147844,
+      "sha256": "2DC001D60A65F92B40D5DF802AFB0C9CA0D6DC88B9E3C7F578C9C59C03485612"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/curso-320.png",
+      "bytes": 118866,
+      "sha256": "8A53A81A21977C861CED7D72A2040DED3CD297B5CAA1F20D8699611B637692A4"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/curso-375.png",
+      "bytes": 111912,
+      "sha256": "AA664CE259760203BDAACCC82BEA7987F9C1D23C7C04EE2DF4CE9ABC1B504AA8"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/curso-768.png",
+      "bytes": 161971,
+      "sha256": "3EE779073EAD68F5152474599E08A825EEE96EAD5DF2DF39E3D22A61DC71F605"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/cursos-1366.png",
+      "bytes": 198256,
+      "sha256": "6E242CC744C96A0433E3603DBDE9E4680AD6122E0C91692C588841D20C3A7667"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/cursos-320.png",
+      "bytes": 99175,
+      "sha256": "8B5D3979AEA13D41BDFE602F03BBA989EE626554592E753E1C4CF033E1D6E04B"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/cursos-375.png",
+      "bytes": 102450,
+      "sha256": "2ECCF195621D851D0551F3F9548E2FE8D4E6DC027D456DB2F791D2DE4950EC56"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/cursos-768.png",
+      "bytes": 149152,
+      "sha256": "EA8F285EE033A931464DF1B78512D7B46C5406A9BA6E41E8F22E4208ADE59D98"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/decision-fut-1366.png",
+      "bytes": 121030,
+      "sha256": "7E8F1CCD1D6B957805617C29A4179092D52FE5B5B74AF99C476E9ECBBC4ABE00"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/decision-fut-320.png",
+      "bytes": 60183,
+      "sha256": "A011326E0F3B868FABA57DD31E43911C83B554360C53FE23015922AF219DE371"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/decision-fut-375.png",
+      "bytes": 58690,
+      "sha256": "BC6E7275807BFA40338CE6E9B1DF46CF1B8B4274E958C97D525B2A618BB13FCC"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/decision-fut-768.png",
+      "bytes": 110155,
+      "sha256": "0B1A4344F9532A12A91A3360FB724F3980E77E4815DFB16E53B398D95EB09BE4"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/dia-1366.png",
+      "bytes": 128903,
+      "sha256": "0CA2E335D643620DAB0C7B0BC5423B197AD47358999322D3A7E8CED25CB62271"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/dia-320.png",
+      "bytes": 78319,
+      "sha256": "0D510C458D3E784905AC7920D4BC7D37B39A69E9B8070B7C4B9B2F7DEF3D8796"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/dia-375.png",
+      "bytes": 72878,
+      "sha256": "EEC82A3604085FF4B27AB71108DF2BE0B6248B069651E77E7D955E27EC09A837"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/dia-768.png",
+      "bytes": 117506,
+      "sha256": "4DE93A2A843629C2011629C8E8A88DD46D43A118A557922389F73ACD015D6905"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/docente-1366.png",
+      "bytes": 216170,
+      "sha256": "E72A6515D93F8A363CF29369A24A297430081E201C39C082058EC3BF48CB0D07"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/docente-320.png",
+      "bytes": 135334,
+      "sha256": "3CD26183D300A61E9D6D3CC6D9BF5B7961E815C8BA1C09AC201EF4FC7CCDCD98"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/docente-375.png",
+      "bytes": 130934,
+      "sha256": "3F9FD1144D2B91053D158973FD70AB8FE40427BFE716D0A487362A81079C08FF"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/docente-768.png",
+      "bytes": 187160,
+      "sha256": "15C34C56B176E86648E77FBBFD2E6D10518C95DC596C73DBE6115440CD973BF2"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/error-login-1366.png",
+      "bytes": 306863,
+      "sha256": "9F86DC76A85D990EF28B871461E88B3FE66FF76F1286AB56192056A0FAE82067"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/error-login-320.png",
+      "bytes": 67773,
+      "sha256": "D072E9FA4ACEE92517E24CF9AC5DCD3041FDFBEC470244935FE801D85D4C3136"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/error-login-375.png",
+      "bytes": 78520,
+      "sha256": "B4862E6BC788F5BCD1FEF2DEF467C942765186E59E6998B3950FF18897B6790F"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/error-login-768.png",
+      "bytes": 183228,
+      "sha256": "34D284322CF4BE641BE1443CAF51E25AA545F0074CEBEF1F0AF7ABDAF3726DAA"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/estudiante-1366.png",
+      "bytes": 222634,
+      "sha256": "F4E5EE6E73CB31B8136BD1325F2C4996FF1458062E60A6673BD045F8FC7AEDD1"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/estudiante-320.png",
+      "bytes": 122386,
+      "sha256": "60730D37835FBA6FE4C9C376FF472FBD1F8F1EAA0F18F996119893FF11F8A9A0"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/estudiante-375.png",
+      "bytes": 127036,
+      "sha256": "8C453B56CC20FF3DCC9A4A3E245F12E861CE62FA29EA8682AC19FD19FCD7F101"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/estudiante-768.png",
+      "bytes": 172841,
+      "sha256": "870A083581A5BDC7D44ABCF332DD8A0C1C52F2C8F068D0569B954E58AB4D8596"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/fut-1366.png",
+      "bytes": 113845,
+      "sha256": "CBD4B78A5E65CAA22A1CE4971E1319FC6AF5AFFCC2DA11EA1F1F1B0022570C1B"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/fut-320.png",
+      "bytes": 51706,
+      "sha256": "19D83E8A80846CD0086CBDA98644997BB6F50C7D880E1B085825AF7CB9DB3E73"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/fut-375.png",
+      "bytes": 54865,
+      "sha256": "05651D534654857AF9F403D116B5FFE115F3E0007C9EB9BB6305B67E6080CB4B"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/fut-768.png",
+      "bytes": 102042,
+      "sha256": "20246D43EC77C85FDE153D83EE293AFDBF381A456D2FD10FD1C78AE203EA8D79"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-asignaciones-1366.png",
+      "bytes": 133858,
+      "sha256": "A06D391975447E930D2A00C93B112FFA836A8B0B8A72EF3231405C48105321E2"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-asignaciones-320.png",
+      "bytes": 64520,
+      "sha256": "F4B6406041E5F6FD78520E30A1E69BEA08900FD01DD998C52B3A64CC35594B59"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-asignaciones-375.png",
+      "bytes": 68142,
+      "sha256": "9629919984B06530647E752ED3F7259372C213C16FF4A594546B417C821B6EEF"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-asignaciones-768.png",
+      "bytes": 128223,
+      "sha256": "160DA517242349C29D1DDAB6FD3A8D95B88AF0BFCF54BD72BBF978CE86FECDE3"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-auditoria-1366.png",
+      "bytes": 200422,
+      "sha256": "CB597A54AAE1FD7C7C19864F1B17CDD953869E19DB02FAEEF9BD9E44368D26FB"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-auditoria-320.png",
+      "bytes": 161310,
+      "sha256": "D81E3EC4561B33EB8FFC72247862A4345417B1981D068A30239C7E1051A21FC4"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-auditoria-375.png",
+      "bytes": 169767,
+      "sha256": "01BF4B6117DD2CEE7A67453DEB71630EAE5AD2A50C61FA1C41D786F470EE91D9"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-auditoria-768.png",
+      "bytes": 217429,
+      "sha256": "F3D08E5DFE6570488D4E56548939B4DFA102305DB3A1B79260B0AA067AE40500"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-docentes-1366.png",
+      "bytes": 135076,
+      "sha256": "89473315CCA70090D28662C477B0CEABC093850954819178973B51E3C566AE39"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-docentes-320.png",
+      "bytes": 69312,
+      "sha256": "DB6BC12797F81DDE137DD01AFE0723EAB02810E68CFD2297DB6CD10E4FDDA124"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-docentes-375.png",
+      "bytes": 72741,
+      "sha256": "8BA40A25E4F244FFDF85A2C6C8458DF932DF393DE062A0F8E3D0240685BAD0F2"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-docentes-768.png",
+      "bytes": 132758,
+      "sha256": "D429C00EC96F37CBA182EB2969638BFD277E1B94AF7A2E184733A17FF24540EC"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-estudiantes-1366.png",
+      "bytes": 154442,
+      "sha256": "23D9F683C1F9A8D0BFEBA8A8374E69133CA567375ED8C1B494995089402AFC87"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-estudiantes-320.png",
+      "bytes": 87764,
+      "sha256": "87072E19C7D64B4B663F4C705AC4CA4C052CA74D5D830CE86836A6436C1F9EF9"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-estudiantes-375.png",
+      "bytes": 91627,
+      "sha256": "6DEC96620216A16B7FAB829E78F3A843675BA372EE01B0799EA3E991F15DE9BA"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-estudiantes-768.png",
+      "bytes": 152304,
+      "sha256": "ED9989D404EF469691BB97D46BCCA2142EAF3A5499E3EA8A1F8ABCC6BE2A1E07"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-grupos-1366.png",
+      "bytes": 134832,
+      "sha256": "FB8861FC67A55A49DBF75CAC8F9FCA3F8BAF4A8027A98AA99C57D3C7BFBE674F"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-grupos-320.png",
+      "bytes": 73205,
+      "sha256": "83D17E7D29E69374980CD88F09160322025DE92ECCE4123D23C96FB2E2D30A39"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-grupos-375.png",
+      "bytes": 76511,
+      "sha256": "BD8379BE26F8021442647A135645139522E67874E027B5DE890DBE8269B3A598"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-grupos-768.png",
+      "bytes": 136317,
+      "sha256": "26110AEE127111F8B349B3274759675883CCD47D415245E68CC6AE8E38A4C4C7"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-horarios-1366.png",
+      "bytes": 132081,
+      "sha256": "3F621E5FD47EB4336223712DE9ACC21C50918A8AFE16C2F117954A8EC3BF12AC"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-horarios-320.png",
+      "bytes": 64450,
+      "sha256": "0D30FE0C1A051DA50F754F3C852EAF430BF46D7D6CE099E9FD641E5A4BEAD391"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-horarios-375.png",
+      "bytes": 67119,
+      "sha256": "C8677781233A7A0E96A5A7AD642957238D18C1AA8605F2EAC40C6116403CD1CA"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-horarios-768.png",
+      "bytes": 127595,
+      "sha256": "BB128E1FF831D052EDD2A41A0EEFEEAD287B3FC3289BF89E0A8F04E3511143A2"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-matriculas-1366.png",
+      "bytes": 150037,
+      "sha256": "0DD071BDADF1748DA21AEAE63C7EA8D156F8C5E1004D0DDD90380B948D0772E1"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-matriculas-320.png",
+      "bytes": 81669,
+      "sha256": "D6DEE7C63F7E26602CC3DC0FC008791B6A5F87459B6BB2B11114C66CBE3DF2E4"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-matriculas-375.png",
+      "bytes": 85625,
+      "sha256": "287206539326C92A32CB93AD93ECB5A5BCCC5952021E1239EE92717E376D75F9"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-matriculas-768.png",
+      "bytes": 147404,
+      "sha256": "C05EEB7BC379FEFD9E442C64EDF9768A9542A36867EE0EBD4C53A7CC651CA6F7"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-periodos-1366.png",
+      "bytes": 126971,
+      "sha256": "B9EA805C94907A9FFAC04AA96AE02939213C2D3F860199D6309C8F849DC4F77F"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-periodos-320.png",
+      "bytes": 59579,
+      "sha256": "A3B84FECD8CF30815206C272ADBE21B575C3169F612A50AB0ED468339E4FAA91"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-periodos-375.png",
+      "bytes": 63814,
+      "sha256": "5A7DCC21B05B7186C4FBA940751367E97873B9164B2B50C7DDC3C101D6F2670B"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-periodos-768.png",
+      "bytes": 121284,
+      "sha256": "FB102B1A218A3F808079680FF19A74306E6974270D087C594317F6235444ED7F"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-roles-1366.png",
+      "bytes": 121067,
+      "sha256": "A5F846D212E9CEF8797E197F5A747679F0C25882302FCC2826F406A6D63BD71B"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-roles-320.png",
+      "bytes": 51780,
+      "sha256": "E57897D9456CE99D65822A26E4DB4D868D9F55ABD4AC8D0767BE2345E5447D34"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-roles-375.png",
+      "bytes": 54617,
+      "sha256": "177456397E0E6116A4341B47B347BA95A5197CD0DB8DA476AB21969C434424C1"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-roles-768.png",
+      "bytes": 114079,
+      "sha256": "38F6D2E7955CC413B19259DD28A6313B056CE3F229E4864100F84C83B7A81054"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-sesiones-1366.png",
+      "bytes": 166954,
+      "sha256": "A31FE3033C35C388B8CC138528FC8C812CD1AF8F3959305E62DDAA21DF22E497"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-sesiones-320.png",
+      "bytes": 110609,
+      "sha256": "9AF21EE7D64D2DCC8303EAB76C854E0AF36AE1BE0449FDB3DE652469A61E3298"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-sesiones-375.png",
+      "bytes": 114995,
+      "sha256": "C5F50AF4695596C8589AF92C4EFEE01AA255418268EBBC4FAC1B8EA9BA9ED53B"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/gestion-sesiones-768.png",
+      "bytes": 174613,
+      "sha256": "5EF4A7FA0391949DEBDF245074F8292F6F2DF98F674D4254031912D26D87D0D1"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/historial-1366.png",
+      "bytes": 224373,
+      "sha256": "BD3D42394B3108E090329CF2B7FADCB48EBE5634A813A35AE3AB0E9C5C47ACE0"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/historial-320.png",
+      "bytes": 122448,
+      "sha256": "74814EEB497D6720FA68ADB0BD36252EDF09104B45CFA4D317377CF611859586"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/historial-375.png",
+      "bytes": 126575,
+      "sha256": "8E73BB1D238F0F8D950404BAC3611664D9618BD3951461E60204DB866601A571"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/historial-768.png",
+      "bytes": 173257,
+      "sha256": "E650DB069A5169DE038938447016A1352E72AB8FD462F16903774D3A0C0256B8"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/login-1366.png",
+      "bytes": 303157,
+      "sha256": "185404365D008000CF7E05406313D715A32970FBE6E4950035793F7CF926799A"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/login-320.png",
+      "bytes": 75775,
+      "sha256": "67CDA7E083FB89A7EEA5615A60B343470ACD23DAA7E7C7F8ADEF97B4DD3F9B48"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/login-375.png",
+      "bytes": 85875,
+      "sha256": "5A31B85CFD20112A4D5E235B72AA172665512DC45293E0D718DCEF47C3FF1C30"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/login-768.png",
+      "bytes": 181057,
+      "sha256": "4D1342BC83FAAB47856CCD399C6F628B669AE78FAAB13DDB4DF98F70280D681A"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/recuperacion-1366.png",
+      "bytes": 29178,
+      "sha256": "87F2800DD30A75DB3CB45EB31E70E87CFDAE5822A606A2EA367D4972A3459C04"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/recuperacion-320.png",
+      "bytes": 19424,
+      "sha256": "427DFBF2F006EB4F993A8ED2181FF84BA64F75589EA7B3093F3252868412204D"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/recuperacion-375.png",
+      "bytes": 20154,
+      "sha256": "C1F6262022E2DAB178524C1C10B79873B5E554BAF064CA1368DE1AC0005A34B2"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/recuperacion-768.png",
+      "bytes": 23990,
+      "sha256": "D869C0CB21E53C62E4A486E733F0187191632211B2233DF601F8735EF8D48B8E"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/registro-1366.png",
+      "bytes": 226400,
+      "sha256": "59AFDDA0B473DA16E8764C16E03732D41C7B441490C1626438A0FCAE4F31258D"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/registro-320.png",
+      "bytes": 140034,
+      "sha256": "6565A50FD2EF474817CF4A47FD82B60DEF74D9C1BDA55CF68BF565615E086A6D"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/registro-375.png",
+      "bytes": 135710,
+      "sha256": "3AAD3E27E744BACCBCD3EDBBCDDBA6EF5E48CE9E207546CF5A70A54F54CA2F17"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/registro-768.png",
+      "bytes": 191451,
+      "sha256": "19A562DDBB893D3454BEF14AF9C164851FB5C7DC4DBD1DAF0B2C795FCF320A4F"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/reporte-recibido-1366.png",
+      "bytes": 204265,
+      "sha256": "5D885D222CB0742E052D203D69547FF139BFFB4BB1729832030517235E178D67"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/reporte-recibido-320.png",
+      "bytes": 105292,
+      "sha256": "88C13DC551061C4A28369AA7CE406EBE471B4039BBB1ED82C1461FD066007102"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/reporte-recibido-375.png",
+      "bytes": 110267,
+      "sha256": "62C27920FE13490028A1352F80D52AF6B2CC3880DA53475864956CA7CDFC2467"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/reporte-recibido-768.png",
+      "bytes": 177208,
+      "sha256": "05047CBD9B62DBE965308CB61470D899BA28B42812C161BA22646232E6302B0E"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/reporte.xlsx",
+      "bytes": 10343,
+      "sha256": "328C435C0A4414F1368AF1AC65206C5587B7A67EAFC511565DFFF49A20C39AE8"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/reportes-1366.png",
+      "bytes": 242491,
+      "sha256": "67708EECE5582D002026363181D517B8A5DD08946E33E327310BD9DC6A9D4C0C"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/reportes-320.png",
+      "bytes": 166495,
+      "sha256": "5B0A79F8AC047AFD90DAE2918CA5E8F58A3C6EEAED945BA4E28150251D876B4F"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/reportes-375.png",
+      "bytes": 165383,
+      "sha256": "81EA7857F03CE2281D3AE821B585E5F1B26AEA4320D55E645747EA2BCE90DFC2"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/reportes-768.png",
+      "bytes": 220320,
+      "sha256": "99612944DC317C9549E67A8D0464D8BCA19F22800FFD80082999CB874CC5CC78"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/resumen-1366.png",
+      "bytes": 163917,
+      "sha256": "244D1672D3CA8F09553C2C51B1EF01ADE21FE48337898D015A5B8BF5D9C969E8"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/resumen-320.png",
+      "bytes": 83300,
+      "sha256": "82E107CEB0859C6BD130B977E7B58CE990BB7141DB4B4A9D430F75FB52EC729B"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/resumen-375.png",
+      "bytes": 78613,
+      "sha256": "744CDB966320C3474816EDA029A7E1C26CF3551EE05CF2BA02A88F9A1F4EC3E0"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/resumen-768.png",
+      "bytes": 130072,
+      "sha256": "9CE8A0BF8B9A654CF9B81FAE12D74CC64B702A85B46B7A2E3C13C15D9AD3E0FE"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/seguimiento-1366.png",
+      "bytes": 117174,
+      "sha256": "7A14F0F6F43AA654269CF29966B78A840E561CC21909B9C80DB75DD3BB453778"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/seguimiento-320.png",
+      "bytes": 55153,
+      "sha256": "D70BF7A15E73325BA0A4E93D7F6CC772284906C6364973C09CDB3F6F19F6365F"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/seguimiento-375.png",
+      "bytes": 58141,
+      "sha256": "5C63490376E68D4CDDE6CF7DC3C5C1D7028494E78EACEC68217558AEBBAD13D1"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/seguimiento-768.png",
+      "bytes": 105433,
+      "sha256": "1A18C25BB27A2BD8B1FC5F6EB2EF8E991F40C595F066C44A66D0621EF569CF38"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/semana-1366.png",
+      "bytes": 116864,
+      "sha256": "055CA9775A7EA9A42421B8BF16B51E843C8B253BD3FF2C277E33271FDCB2F79D"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/semana-320.png",
+      "bytes": 66840,
+      "sha256": "D10077774062458F184C658BAA036C74E48AA6039FDC35DE5AC60732E361185D"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/semana-375.png",
+      "bytes": 61362,
+      "sha256": "528CC2F5F7150459CF5010A82D06C362096B18F1367BA242EF4AEDA17FAC45F5"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/semana-768.png",
+      "bytes": 105490,
+      "sha256": "061325A1165464529B5B3329E75831C18C322B8103EE705A42AACCA7F48F0C71"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/unidades-1366.png",
+      "bytes": 161615,
+      "sha256": "6E2187E7E3CBB7B3F9E664EC046216A54D740254256085764C0F1BC4A71CD29E"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/unidades-320.png",
+      "bytes": 84278,
+      "sha256": "3303244BE21983155DE8AE2E9A190B3205EEA87D83CB06DDEF1809213B0DA826"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/unidades-375.png",
+      "bytes": 79753,
+      "sha256": "1BD82D49154B09F902120F15A58A6C724B69B1B3912AFCAE59F859578FC75666"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/unidades-768.png",
+      "bytes": 132175,
+      "sha256": "4121BAA41DF2F84045C2A80B9B7AA0FD5EAE20089A74E1FB512CBF218424BECA"
+    },
+    {
+      "ruta": "06-PRUEBAS/Edge/visual.json",
+      "bytes": 33136,
+      "sha256": "BC1C3CC3DD9CC139A6B24ED882182CE5C688A109AE38906DABB56161A19FF39E"
+    },
+    {
+      "ruta": "06-PRUEBAS/Esquema.log",
+      "bytes": 144,
+      "sha256": "6320706D48A62FD44098BAB2414907E4541F8BCDEA6C74954C72843185D3B576"
+    },
+    {
+      "ruta": "06-PRUEBAS/Instalacion.log",
+      "bytes": 3225,
+      "sha256": "66DA3375578320CAA30904BC8E78B4883C0EDDDBA8FA59B28B0B4E4D5E7D51C2"
+    },
+    {
+      "ruta": "06-PRUEBAS/Instalacion.ps1",
+      "bytes": 2574,
+      "sha256": "C720DE3F8EF32BAAC6C6201E5A12FF2D9E4194C0E163EE6DD18E4E469268FB50"
+    },
+    {
+      "ruta": "06-PRUEBAS/Preproduccion.cjs",
+      "bytes": 13664,
+      "sha256": "9ABA5C71700D0B682A730790005306C2BCEBAC645C08C2950E8D0ACC54DCEE3D"
+    },
+    {
+      "ruta": "06-PRUEBAS/Recorrido.log",
+      "bytes": 3838,
+      "sha256": "E69CE8D6E7E189032478D31DB797FF4162097B1B462945B1517BAE2740533B42"
+    },
+    {
+      "ruta": "06-PRUEBAS/Recorrido.ps1",
+      "bytes": 6015,
+      "sha256": "B0FF4B805C92E7642E6BFEA24C7CD1E8EECE2E7FF15C37E310AB2CD8BFE46B04"
+    },
+    {
+      "ruta": "06-PRUEBAS/Regresion.log",
+      "bytes": 12161,
+      "sha256": "56DCB72486C81E71F16F1B6DAE6C5DBB2D17EED97326D5003491758B6912C2BE"
+    },
+    {
+      "ruta": "06-PRUEBAS/Release.log",
+      "bytes": 975,
+      "sha256": "C4C9C6F89C1D47A926652039FC39F47038D55B84BEF268050C2BABE315484EBA"
+    },
+    {
+      "ruta": "06-PRUEBAS/RESULTADOS.md",
+      "bytes": 3869,
+      "sha256": "3EEC0B7EE6BEA742832C90D57C10F6BE8A62E8183606903BCAA10FEEB1409695"
+    },
+    {
+      "ruta": "06-PRUEBAS/Sonda.log",
+      "bytes": 125,
+      "sha256": "BF9F57B6E88494A03729C01928A48887361268A908CC8CBB6503B7AA75DC5158"
+    },
+    {
+      "ruta": "06-PRUEBAS/SondaExtendida.log",
+      "bytes": 158,
+      "sha256": "23D8BBAFD5F532197E12FE9889FF7D6BC9DF90E23B92B9FDB04F22DB4C2D09FE"
+    },
+    {
+      "ruta": "06-PRUEBAS/ValidarExcel8.ps1",
+      "bytes": 1089,
+      "sha256": "0AC74770F6DE6ED765F025A25194AA5FBE437CCE097CBBBB7C2536217ACD20D6"
+    },
+    {
+      "ruta": "GUIA-PARA-MI-COMPAÑERO.md",
+      "bytes": 11517,
+      "sha256": "FE708D7140B5ED5B382A6E116D718AEA373BD8FFC86B047F62C5E33D661E7B7B"
+    },
+    {
+      "ruta": "LEEME-PRIMERO.md",
+      "bytes": 898,
+      "sha256": "A9DD9CFB55981777A2D3169FC3F11B6D9787819BA84F993A351EEE017B07558F"
+    }
+  ]
+}

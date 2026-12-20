@@ -1,0 +1,143 @@
+Instancia 'AuraValidacion8' de LocalDB iniciada.
+
+Processed 768 pages for database 'AURA_DemoQA_34f11537edea46829dff1743b62cf639', file 'AURA_Demo_d654e249' on file 1.
+Processed 2 pages for database 'AURA_DemoQA_34f11537edea46829dff1743b62cf639', file 'AURA_Demo_d654e249_log' on file 1.
+RESTORE DATABASE successfully processed 770 pages in 0.022 seconds (273.259 MB/sec).
+2026-12-20T09:41:49.0968093-05:00 Alta inicial completada en AURA_DemoQA_34f11537edea46829dff1743b62cf639
+OK conexión inicial sin sysadmin ni db_owner, miembro AuraWeb
+Edge 159.0.4402.72
+/cuenta/login
+VISTA login []
+/cuenta/login
+VISTA admin []
+OK web sin acceso a copias o Web.config
+/academia
+VISTA academia []
+/academia?modulo=docentes
+OK docentes 881201
+/academia/acceso
+/academia?modulo=estudiantes
+OK estudiantes 881201
+/academia/acceso
+OK periodos 881201
+/admin/unidades
+OK asignaciones 881201
+OK grupos 881201
+OK matriculas 881201
+OK horarios 881201
+OK sesiones 881201
+OK horarios 881202
+OK sesiones 881202
+OK horarios 881203
+OK sesiones 881203
+/cuenta/login
+VISTA docente []
+/docente/dashboard
+VISTA api []
+/docente/unidades/881201/grupo/881201/semana/1
+/docente/unidades/881201/grupo/881201/semana/1/dia/23/sesion/881201
+OK registro P
+/docente/unidades/881201/grupo/881201/semana/1/dia/23/sesion/881202
+OK registro F
+/docente/unidades/881201/grupo/881201/semana/1/dia/23/sesion/881203
+OK registro T
+/cuenta/login
+VISTA estudiante []
+/alumno/asistencias/881201/1
+VISTA asistencias []
+/fut/nueva/881202
+VISTA fut []
+/fut
+VISTA decision-fut []
+OK adjunto PNG titular y autorización
+/fut
+VISTA aplicar-fj []
+/alumno/asistencias/881201/1
+Porcentajes antes/después [ '33.33 %' ] [ '0 %' ]
+/docente/reportes/881201/1
+VISTA reportes []
+/admin/reportes
+OK bandeja []
+/academia?modulo=docentes
+/docente/unidades
+/alumno/cursos
+VISTA cursos []
+/alumno/cursos/881201
+VISTA unidades []
+/docente/unidades/881201
+VISTA gestion-docentes []
+/academia?modulo=estudiantes
+VISTA calendario []
+/alumno/asistencias
+VISTA curso []
+/docente/unidades/881201/grupo/881201/semana/1
+VISTA gestion-estudiantes []
+/academia?modulo=periodos
+VISTA historial []
+/fut
+VISTA semana []
+/docente/unidades/881201/grupo/881201/semana/1/dia/23
+VISTA gestion-periodos []
+/academia?modulo=grupos
+VISTA seguimiento []
+VISTA dia []
+/docente/unidades/881201/grupo/881201/semana/1/dia/23/sesion/881201
+VISTA gestion-grupos []
+/academia?modulo=matriculas
+VISTA registro []
+/fut
+VISTA gestion-matriculas []
+/academia?modulo=asignaciones
+VISTA alertas []
+/docente/reportes
+VISTA gestion-asignaciones []
+/academia?modulo=horarios
+VISTA resumen []
+VISTA gestion-horarios []
+/academia?modulo=sesiones
+VISTA gestion-sesiones []
+/academia?modulo=roles
+VISTA gestion-roles []
+/academia?modulo=auditoria
+VISTA gestion-auditoria []
+/admin/docentes
+VISTA admin-docentes []
+/admin/estudiantes
+VISTA admin-estudiantes []
+/admin/programas
+VISTA admin-programas []
+/admin/unidades
+VISTA admin-unidades []
+/admin/grupos
+VISTA admin-grupos []
+/admin/asignaciones
+VISTA admin-asignaciones []
+/admin/reportes
+VISTA admin-reportes []
+/fut
+VISTA admin-fut []
+/academia/acceso
+VISTA recuperacion []
+/cuenta/login
+VISTA error-login []
+/admin/reportes
+/admin/reportes/1
+VISTA reporte-recibido []
+OK cierre y revocación
+OK cierre y revocación
+OK cierre y revocación
+Marcas, auditoría de asistencia, reportes, gestión = 3:4:1:16
+OK PORTADA y ASISTENCIA, fila 8 9 con P, FJ y T
+Edge 159.0.4402.72
+/cuenta/login
+/admin/reportes
+/academia?modulo=auditoria
+OK cierre y revocación
+/cuenta/login
+/docente/reportes/881201/1
+OK cierre y revocación
+/cuenta/login
+/alumno/asistencias/881201/1
+/fut
+OK cierre y revocación
+OK persistencia de los tres roles tras reinicio de IIS Express

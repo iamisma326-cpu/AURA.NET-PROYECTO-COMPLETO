@@ -1,0 +1,10 @@
+﻿<!doctype html><html lang="es"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Acceso · AURA</title><link rel="stylesheet" href="~/Content/aura.css"/><link rel="stylesheet" href="~/Content/admin.css"/></head>
+<body><main class="acceso"><h1>Crear o restablecer contraseña</h1>
+<p>Solicite un código al administrador tras verificar su identidad. El código dura 20 minutos.</p>
+@if(ViewBag.Error!=null){<p role="alert">@ViewBag.Error</p>}
+<form method="post" action="~/academia/acceso" class="academia">@Html.AntiForgeryToken()
+<label>Código de un solo uso<input name="codigo" autocomplete="one-time-code" required maxlength="64"/></label>
+<label>Nueva contraseña (12 a 128 caracteres)<input required type="password" name="clave" autocomplete="new-password" minlength="12" maxlength="128"/></label>
+<label>Repita la contraseña<input required name="repetir" type="password" autocomplete="new-password" minlength="12" maxlength="128"/></label>
+<button>Guardar contraseña</button></form><a href="~/cuenta/login">Volver al ingreso</a></main></body></html>

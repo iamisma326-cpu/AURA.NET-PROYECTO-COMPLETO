@@ -1,0 +1,12 @@
+article,[role=status],[role=alert]{background:white;border-radius:18px;box-shadow:0 5px 20px #1735560d;margin:18px 0;padding:clamp(16px,3vw,30px);overflow-wrap:anywhere;max-width:900px}
+article h2{margin:12px 0}article small{color:#46637e}article a{display:inline-block;color:#15589b;font-weight:700;margin-top:12px;text-decoration:underline}
+.fila{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.pill{border-radius:30px;font-size:.86rem;padding:7px 14px;background:#fff3ce;color:#795202}
+.Aplicada,.Aprobada,[role=status]{background:#dcf8ef;color:#095747}
+.Rechazada,[role=alert]{background:#ffeded;color:#972937}
+article label{display:block;font-weight:600;margin:16px 0}
+article input,article textarea{display:block;margin-top:8px;box-sizing:border-box;max-width:100%}
+article textarea{width:100%;border:1px solid #a9bfd6;border-radius:12px;min-height:90px;padding:12px;font:inherit}
+.campus main article button{background:#154c87;border:0;color:white;padding:12px 20px;border-radius:10px;cursor:pointer;font-weight:700;margin:12px 6px 0 0}
+.campus main article button.rechazo{background:#963043}.campus main article button:hover{filter:brightness(1.2)}
+

@@ -1,0 +1,33 @@
+﻿.alumno .metricas{grid-template-columns:repeat(3,minmax(0,1fr))}
+.alumno .metricas article:nth-child(2){border-top-color:#c65343}
+.alumno .metricas article:nth-child(3){border-top-color:#f49a21}
+.alumno .metricas article:nth-child(n+5){border-top-color:#93aebb}
+.alumno .nota{color:#456474;font-size:.94rem}
+.alumno .detalle h2{margin-top:.5rem}
+.selector,.enlaces{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center}
+.selector a,.enlaces a{background:white;border-radius:.6rem;border:1px solid #a5cfd4;padding:.55rem .8rem;font-weight:600;text-decoration:none}
+.selector a:hover,.selector .elegida,.enlaces a:last-child{background:#0a4d68;color:white}
+.riesgo{background:#e3f5f6;color:#075268;padding:1rem;border-radius:.65rem;margin:.7rem 0}
+.riesgo.alerta{background:#fff0dd;color:#8c430b;border-left:4px solid #ed8b23}
+.historia{border:1px solid #d5e5e9;border-radius:1rem;background:white;overflow:auto}
+.historia table{width:100%;text-align:left;border-collapse:collapse}
+.historia th,.historia td{padding:.9rem;border-bottom:1px solid #dce8ee}
+.historia th{background:#dff5f6;color:#0a4d68}
+.historia td:nth-child(3){white-space:nowrap;font-variant-numeric:tabular-nums}
+.historia .marca{display:inline-block;padding:.3rem .65rem;border-radius:.55rem;background:#edf2f6;font-weight:600}
+.historia .tipo-0{color:#046053;background:#dcf7ef}
+.historia .tipo-1{color:#992e23;background:#ffede9}
+.historia .tipo-2{color:#894302;background:#fff1d8}
+.historia .tipo-3{color:#244578;background:#e1ecff}
+.historia button:disabled{display:block;padding:.5rem;background:#edf2f6;color:#566a76;font-size:.88rem;margin:.55rem 0;cursor:not-allowed}
+.alumno details{margin-top:1.5rem;background:white}
+.alumno summary{color:#0a4d68;cursor:pointer;font-weight:600}
+@media(max-width:1000px){
+.historia table,.historia tbody,.historia tr{display:block}
+.historia thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.historia tr{padding:1rem;border-bottom:1px solid #c6dfe5}
+.historia td{display:grid;grid-template-columns:5rem minmax(0,1fr);align-items:center;gap:.35rem;padding:.35rem;border:0}
+.historia td:before{content:attr(data-label);color:#0a4d68;font-weight:600}
+.historia td>*{grid-column:2;justify-self:start}
+}
+@media(max-width:650px){.alumno .metricas{grid-template-columns:repeat(2,minmax(0,1fr))}.alumno .metricas article{padding:.85rem}.selector a{padding:.5rem .65rem}}

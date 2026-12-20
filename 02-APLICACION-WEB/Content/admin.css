@@ -1,0 +1,30 @@
+﻿.gestion aside{overflow-y:auto;padding-top:1rem}
+.gestion aside nav{gap:.25rem;margin-top:.8rem}
+.gestion aside nav a{padding:.65rem .85rem}
+.gestion .detalle,.gestion .tarjeta{margin-top:1.4rem}
+.gestion h2{margin-top:.65rem}
+.gestion .metricas{grid-template-columns:repeat(auto-fit,minmax(min(14rem,100%),1fr))}
+.gestion .metricas strong{font-size:2rem}
+.gestion .metricas article:last-child{border-color:#e4ae69}
+.gestion main button,.buzon{background:#0a4d68;color:white;text-decoration:none;padding:.65rem 1rem;border-radius:.6rem}
+.gestion main button:hover,.buzon:hover{background:#006968}
+.gestion .buscar,.paginas{display:flex;align-items:center;flex-wrap:wrap;gap:.8rem;margin:1.5rem 0}
+.paginas{justify-content:space-between}
+.tabla{overflow-x:auto;background:white;border:1px solid #d7e6ec;border-radius:1rem}
+.tabla table{width:100%;border-collapse:collapse;text-align:left}
+.tabla th{background:#dff5f6;color:#0a4d68}
+.tabla td,.tabla th{padding:1rem;min-width:7rem;border-bottom:1px solid #e3edf2}
+.tabla tr:hover{background:#f5fcfc}
+.gestion summary{cursor:pointer;color:#006968;font-weight:600}
+.gestion code{overflow-wrap:anywhere}
+@media(max-width:760px){.gestion aside{max-height:none}.gestion aside nav{display:flex;flex-wrap:nowrap;overflow-x:auto;min-width:0}.gestion aside nav a{white-space:nowrap}.gestion .metricas{grid-template-columns:repeat(2,minmax(0,1fr))}.gestion .metricas article{padding:.8rem}.tabla td,.tabla th{padding:.7rem}}
+.gestion form[action="/admin/guardar"]{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));gap:1rem;align-items:end;margin-top:1rem}
+.gestion form[action="/admin/guardar"] label{display:grid;gap:.4rem;min-width:0}
+.gestion form[action="/admin/guardar"] :is(input,select,button){box-sizing:border-box;width:100%;min-width:0;min-height:44px;font:inherit;border:1px solid #35637a;border-radius:.5rem;padding:.55rem}
+.gestion :focus-visible{outline:3px solid #ad5700;outline-offset:3px}
+.academia{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,14rem),1fr));align-items:end;margin:1rem 0}
+.academia label{display:grid;gap:.4rem;min-width:0}
+.academia :is(input:not([type=checkbox]),select,button){width:100%;box-sizing:border-box;min-height:44px;padding:.55rem;font:inherit;border:1px solid #35637a;border-radius:.5rem}
+.academia button{background:#006968;color:white;cursor:pointer}
+main.acceso{max-width:32rem;padding:2rem;margin:auto;background:white;color:#103957}
+.acceso .academia{grid-template-columns:1fr}

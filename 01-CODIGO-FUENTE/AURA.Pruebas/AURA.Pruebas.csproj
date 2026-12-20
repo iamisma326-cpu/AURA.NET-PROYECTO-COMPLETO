@@ -1,0 +1,17 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <OutputType>Exe</OutputType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Transactions" />
+    <EmbeddedResource Include="..\BaseDatos\005_DemoMatriculas.sql" LogicalName="DemoMatriculas.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AURA.Negocio\AURA.Negocio.csproj" />
+    <ProjectReference Include="..\AURA.Datos\AURA.Datos.csproj" />
+    <ProjectReference Include="..\AURA.Entidades\AURA.Entidades.csproj" />
+  </ItemGroup>
+</Project>
+

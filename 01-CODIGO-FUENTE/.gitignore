@@ -1,0 +1,16 @@
+.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+*.mdf
+*.ldf
+
+
+*.bak
+*.publishsettings
+*.pfx
+.env*
+Publicacion/
+Publicacion8/
+AURA-Windows-Release.zip

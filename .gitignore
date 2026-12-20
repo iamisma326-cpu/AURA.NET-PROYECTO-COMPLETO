@@ -1,0 +1,5 @@
+.vs/
+*.suo
+*.user
+.DS_Store
+Thumbs.db

@@ -1,0 +1,52 @@
+Instancia 'AuraValidacion8' de LocalDB iniciada.
+
+2026-12-20T09:41:50.8237813-05:00 Framework Release 534296
+2026-12-20T09:41:50.9267692-05:00 SQL 17.00.4025 conectado en master
+OK paquete Release
+2026-12-20T09:41:51.0839943-05:00 Base Nueva (localdb)\AuraValidacion8 / AURA_Limpia_5e6128e2e7
+2026-12-20T09:41:51.3785066-05:00 Aplicando 000_Inicial.sql
+2026-12-20T09:41:51.4239717-05:00 Aplicando 001_Identity.sql
+2026-12-20T09:41:51.5045990-05:00 Aplicando 002_Calendario.sql
+2026-12-20T09:41:51.5897699-05:00 Aplicando 004_Matriculas.sql
+2026-12-20T09:41:51.6187815-05:00 Aplicando 006_Asistencias.sql
+2026-12-20T09:41:51.6941581-05:00 Aplicando 007_Reportes.sql
+2026-12-20T09:41:51.7381705-05:00 Aplicando 008_Alumno.sql
+2026-12-20T09:41:51.7856150-05:00 Aplicando 009_Fut.sql
+2026-12-20T09:41:51.8628124-05:00 Aplicando 010_Gestion.sql
+2026-12-20T09:41:51.8965027-05:00 Aplicando 011_Permisos.sql
+2026-12-20T09:41:51.9170430-05:00 Aplicando 012_Academia.sql
+2026-12-20T09:41:51.9919495-05:00 Aplicando 013_Control.sql
+2026-12-20T09:41:52.2360766-05:00 OK esquema 013
+2026-12-20T09:41:52.2710937-05:00 Base Actualizar (localdb)\AuraValidacion8 / AURA_Limpia_5e6128e2e7
+2026-12-20T09:41:52.3009412-05:00 Aplicando 010_Gestion.sql
+2026-12-20T09:41:52.3443992-05:00 Aplicando 011_Permisos.sql
+2026-12-20T09:41:52.3634215-05:00 Aplicando 012_Academia.sql
+2026-12-20T09:41:52.4159047-05:00 Aplicando 013_Control.sql
+2026-12-20T09:41:52.4551816-05:00 OK esquema 013
+2026-12-20T09:41:52.4836494-05:00 Base Actualizar (localdb)\AuraValidacion8 / AURA_Limpia_5e6128e2e7
+2026-12-20T09:41:52.5091643-05:00 Aplicando 010_Gestion.sql
+2026-12-20T09:41:52.5352544-05:00 Aplicando 011_Permisos.sql
+2026-12-20T09:41:52.5538157-05:00 Aplicando 012_Academia.sql
+2026-12-20T09:41:52.6116075-05:00 Aplicando 013_Control.sql
+2026-12-20T09:41:52.6373979-05:00 OK esquema 013
+2026-12-20T09:41:52.6639627-05:00 Base Verificar (localdb)\AuraValidacion8 / AURA_Limpia_5e6128e2e7
+2026-12-20T09:41:52.6905957-05:00 OK esquema 013
+OK instalación vacía y doble actualización
+2026-12-20T09:41:53.5859045-05:00 Alta inicial completada en AURA_Limpia_5e6128e2e7
+OK administrador inicial
+OK rechaza segunda alta
+2026-12-20T09:41:55.0620983-05:00 Permisos verificados en AURA_Limpia_5e6128e2e7
+2026-12-20T09:41:55.1109236-05:00 Permisos verificados en AURA_Limpia_5e6128e2e7
+OK concesión y verificación del servicio restringido
+2026-12-20T09:41:55.2343066-05:00 Restaurar en (localdb)\AuraValidacion8 / AURA_Demo_62a41aed02
+2026-12-20T09:41:55.9897336-05:00 Restauración terminada. Revise también el informe de integridad.
+2026-12-20T09:41:56.0207503-05:00 Base Actualizar (localdb)\AuraValidacion8 / AURA_Demo_62a41aed02
+2026-12-20T09:41:56.0938176-05:00 Aplicando 010_Gestion.sql
+2026-12-20T09:41:56.1184114-05:00 Aplicando 011_Permisos.sql
+2026-12-20T09:41:56.1313214-05:00 Aplicando 012_Academia.sql
+2026-12-20T09:41:56.1820373-05:00 Aplicando 013_Control.sql
+2026-12-20T09:41:56.5027201-05:00 OK esquema 013
+Tablas Vistas Procedimientos Relaciones Indices Restricciones
+------ ------ -------------- ---------- ------- -------------
+28 10 7 39 56 21
+OK restauración independiente y esquema 013

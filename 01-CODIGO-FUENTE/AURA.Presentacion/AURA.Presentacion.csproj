@@ -1,0 +1,64 @@
+<Project ToolsVersion="Current" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition="'$(Configuration)' == ''">Debug</Configuration>
+    <ProjectGuid>{938B1271-AC90-4B22-9119-5FA7A2C80001}</ProjectGuid>
+    <ProjectTypeGuids>{349C5851-65DF-11DA-9384-00065B846F21};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <OutputType>Library</OutputType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <OutputPath>bin\</OutputPath>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">18.0</VisualStudioVersion>
+    <VSToolsPath Condition="'$(VSToolsPath)' == ''">$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)</VSToolsPath>
+    <UseIISExpress>true</UseIISExpress>
+    <IISExpressAnonymousAuthentication>enabled</IISExpressAnonymousAuthentication>
+    <IISExpressWindowsAuthentication>disabled</IISExpressWindowsAuthentication>
+    <IISExpressSSLPort>44361</IISExpressSSLPort>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <PackageReference Include="ClosedXML" Version="0.105.0" />
+    <Content Include="Views\Admin\Index.cshtml;Views\Admin\Error.cshtml;Content\admin.css" />
+    <Content Include="Views\Alumno\Index.cshtml;Views\Alumno\Error.cshtml;Content\alumno.css;Scripts\alumno.js" />
+    <Reference Include="System.Drawing" />
+    <Content Include="Views\Fut\Index.cshtml;Content\fut.css;Scripts\fut.js" />
+    <Content Include="Scripts\mis-unidades.js" />
+    <Compile Include="Controllers\MisUnidadesController.cs;Controllers\AcademiaController.cs;Models\Academia.cs" />
+    <Content Include="Views\Academia\Index.cshtml;Views\Academia\Acceso.cshtml" />
+    <Compile Include="Controllers\FutController.cs;Controllers\AlumnoController.cs;Controllers\AdminController.cs;Controllers\ReportesController.cs;ExcelSemanal.cs" />
+    <Content Include="ClosedXML-LICENSE.txt;Views\Reportes\Index.cshtml;Content\reportes.css" />
+    <Reference Include="Microsoft.CSharp" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Net.Http" />
+    <PackageReference Include="Microsoft.AspNet.WebApi.WebHost" Version="5.2.9" />
+    <PackageReference Include="Microsoft.AspNet.Mvc" Version="5.2.9" />
+    <ProjectReference Include="..\AURA.Negocio\AURA.Negocio.csproj"><Project>{938B1271-AC90-4B22-9119-5FA7A2C80002}</Project><Name>AURA.Negocio</Name></ProjectReference>
+    <ProjectReference Include="..\AURA.Datos\AURA.Datos.csproj"><Project>{938B1271-AC90-4B22-9119-5FA7A2C80003}</Project><Name>AURA.Datos</Name></ProjectReference>
+    <ProjectReference Include="..\AURA.Entidades\AURA.Entidades.csproj"><Project>{938B1271-AC90-4B22-9119-5FA7A2C80004}</Project><Name>AURA.Entidades</Name></ProjectReference>
+    <Compile Include="App_Start\RouteConfig.cs;Models\LoginViewModel.cs;MvcApplication.cs;Startup.cs;Controllers\CuentaController.cs" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <PackageReference Include="Microsoft.Owin.Host.SystemWeb" Version="4.2.3" />
+    <PackageReference Include="Microsoft.Owin.Security.Cookies" Version="4.2.3" />
+    <PackageReference Include="Microsoft.AspNet.Identity.Owin" Version="2.2.4" />
+    <Content Include="Views\Cuenta\Login.cshtml;Content\logo.png;Scripts\login.js;Content\panel.css;Scripts\panel.js;Views\Unidades\Error.cshtml" />
+    <None Include="Web.Release.config;Properties\PublishProfiles\Windows.pubxml" />
+    <Compile Include="Controllers\UnidadesController.cs" />
+    <Content Include="Global.asax;Web.config;Views\Web.config;Views\Unidades\Index.cshtml;Content\aura.css" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <Import Project="$(VSToolsPath)\WebApplications\Microsoft.WebApplication.targets" />
+  <ProjectExtensions>
+    <VisualStudio><FlavorProperties GUID="{349C5851-65DF-11DA-9384-00065B846F21}"><WebProjectProperties>
+      <UseIIS>True</UseIIS><AutoAssignPort>True</AutoAssignPort><IISUrl>https://localhost:44361/</IISUrl>
+      <NTLMAuthentication>False</NTLMAuthentication><UseCustomServer>False</UseCustomServer>
+      <SaveServerSettingsInUserFile>False</SaveServerSettingsInUserFile>
+    </WebProjectProperties></FlavorProperties></VisualStudio>
+  </ProjectExtensions>
+</Project>
+
+
+

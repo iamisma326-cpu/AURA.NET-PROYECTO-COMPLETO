@@ -1,0 +1,26 @@
+SesionId Estado
+-------- ------
+881201 A
+881202 FJ
+881203 T
+EstadoAntes EstadoDespues eventos
+----------- ------------- -------
+NULL A 1
+NULL F 1
+F FJ 1
+NULL T 1
+Estado Aplicacion
+------ ----------
+Aplicada 4
+adjuntos
+--------
+1
+Destino Semana FJ
+------- ------ --
+Administrador 1 1
+Auditoria
+---------
+16
+Codigos
+-------
+0
