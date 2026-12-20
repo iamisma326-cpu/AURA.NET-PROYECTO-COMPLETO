@@ -1,4 +1,4 @@
-name: Compilar y desplegar a MonsterASP.NET
+name: Compilar y publicar rama deploy (Git deploy MonsterASP)
 
 on:
   push:
@@ -6,20 +6,22 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
-  group: deploy-monsterasp-main
+  group: deploy-branch-main
   cancel-in-progress: true
 
 jobs:
-  build_and_deploy:
-    name: Compilar y desplegar
+  build_and_publish_branch:
+    name: Compilar, verificar y actualizar rama deploy
     runs-on: windows-latest
 
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Preparar MSBuild
         uses: microsoft/setup-msbuild@v2
@@ -64,33 +66,33 @@ jobs:
           $config = Get-Content "publish\Web.config" -Raw
           if ($config -match "LocalDB") { throw "El Web.config publicado conserva la cadena LocalDB de desarrollo" }
           if ($config -notmatch 'key="AuraProduccion"\s+value="1"') { throw "El Web.config publicado no tiene AuraProduccion=1" }
+          # El paquete publicado no debe llevar transformaciones ni perfiles de Visual Studio
+          Remove-Item "publish\Web.*.config" -Force -ErrorAction SilentlyContinue
+          Remove-Item "publish\*.pubxml" -Force -ErrorAction SilentlyContinue
+          Get-ChildItem publish | Select-Object Name, Mode | Format-Table -AutoSize
           Write-Host "Paquete verificado: $((Get-ChildItem publish -Recurse -File).Count) archivos"
 
-      - name: Comprobar secretos de MonsterASP
-        id: secretos
+      # Crea/actualiza la rama huérfana 'deploy' con SOLO el sitio compilado en la raíz.
+      # En MonsterASP: Git deploy -> repositorio + rama 'deploy' + tipo 'Static' -> Pull latest -> Publish.
+      - name: Actualizar rama deploy
         shell: pwsh
-        env:
-          WEBSITE_NAME: ${{ secrets.WEBSITE_NAME }}
-          SERVER_COMPUTER_NAME: ${{ secrets.SERVER_COMPUTER_NAME }}
-          SERVER_USERNAME: ${{ secrets.SERVER_USERNAME }}
-          SERVER_PASSWORD: ${{ secrets.SERVER_PASSWORD }}
         run: |
-          if ($env:WEBSITE_NAME -and $env:SERVER_COMPUTER_NAME -and $env:SERVER_USERNAME -and $env:SERVER_PASSWORD) {
-            "ready=true" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
-            Write-Host "Secretos Web Deploy presentes."
-          } else {
-            "ready=false" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
-            Write-Warning "Faltan secretos (WEBSITE_NAME, SERVER_COMPUTER_NAME, SERVER_USERNAME, SERVER_PASSWORD). Se omite el despliegue."
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          $destino = Join-Path $env:RUNNER_TEMP "deploy-branch"
+          if (Test-Path $destino) { Remove-Item -Recurse -Force $destino }
+          git worktree add --detach $destino
+          Push-Location $destino
+          try {
+            git checkout --orphan deploy-nueva
+            git rm -rf . --quiet
+            Copy-Item -Recurse -Force "$env:GITHUB_WORKSPACE\publish\*" .
+            git add -A
+            git commit --quiet -m "Sitio publicado desde $env:GITHUB_SHA"
+            git push --force origin HEAD:deploy
+            if ($LASTEXITCODE -ne 0) { throw "No se pudo actualizar la rama deploy" }
           }
-
-      - name: Desplegar en MonsterASP.NET (Web Deploy)
-        if: steps.secretos.outputs.ready == 'true'
-        uses: rasmusbuchholdt/simply-web-deploy@2.2.0
-        with:
-          website-name: ${{ secrets.WEBSITE_NAME }}
-          server-computer-name: ${{ secrets.SERVER_COMPUTER_NAME }}
-          server-username: ${{ secrets.SERVER_USERNAME }}
-          server-password: ${{ secrets.SERVER_PASSWORD }}
-          source-path: '\publish\'
-          target-delete: 'false'
-          skip-directory-paths: '\App_Data'
+          finally {
+            Pop-Location
+            git worktree remove --force $destino 2>$null
+          }
