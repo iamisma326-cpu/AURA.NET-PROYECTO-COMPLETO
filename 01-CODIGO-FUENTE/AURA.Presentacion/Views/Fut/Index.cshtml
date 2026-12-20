@@ -13,14 +13,35 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>@titulo · AURA</title>
-<link rel="stylesheet" href="~/Content/aura.css"/><link rel="stylesheet" href="~/Content/panel.css"/><link rel="stylesheet" href="~/Content/fut.css"/>
+<link rel="stylesheet" href="~/Content/aura.css"/><link rel="stylesheet" href="~/Content/panel.css"/>
+@if(alumno){<link rel="stylesheet" href="~/Content/alumno.css"/>}
+@if(admin){<link rel="stylesheet" href="~/Content/admin.css"/>}
+<link rel="stylesheet" href="~/Content/fut.css"/>
 <script defer src="~/Scripts/fut.js"></script></head>
-<body class="campus">
+<body class="campus @(alumno ? "alumno" : admin ? "gestion" : "")">
 <aside>
 <a class="identidad" href="@panel"><img src="~/Content/logo.png" alt="Instituto Argentina"/> AURA</a>
-<nav><a href="@panel">◫ Mi panel</a>
-<a href="@(alumno?Url.Content("~/alumno/asistencias"):admin?Url.Content("~/admin/reportes"):Url.Content("~/docente/reportes"))">@(alumno?"Mis asistencias":"Reportes")</a>
-<a class="actual" href="~/fut">◈ @titulo</a></nav>
+<nav aria-label="@(alumno ? "Área del estudiante" : admin ? "Administración" : "Área docente")">
+@if(alumno){
+<a href="~/alumno"><span>◫</span> Mi panel</a>
+<a href="~/alumno/cursos"><span>▤</span> Mis cursos</a>
+<a href="~/alumno/asistencias"><span>✓</span> Mis asistencias</a>
+<a class="actual" href="~/fut"><span>◈</span> Mis solicitudes FUT</a>
+}
+else if(admin){
+foreach(var item in AURA.Entidades.Administracion.Secciones){
+<a href="@(item.Key == "inicio" ? Url.Content("~/admin") : Url.Content("~/admin/") + item.Key)">@item.Value</a>
+}
+<a href="~/academia">Gestión académica y cuentas</a>
+<a class="actual" href="~/fut"><span>◈</span> Solicitudes FUT</a>
+}
+else{
+<a href="~/docente/dashboard"><span>◫</span> Dashboard</a>
+<a href="~/docente/reportes"><span>▥</span> Reportes y estadísticas</a>
+<a href="~/docente/unidades"><span>▤</span> Mis unidades</a>
+<a class="actual" href="~/fut"><span>◈</span> Alertas académicas</a>
+}
+</nav>
 <form method="post" action="~/cuenta/salir">@Html.AntiForgeryToken()<button>Cerrar sesión</button></form>
 </aside>
 <main>
