@@ -1,0 +1,96 @@
+name: Compilar y desplegar a MonsterASP.NET
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-monsterasp-main
+  cancel-in-progress: true
+
+jobs:
+  build_and_deploy:
+    name: Compilar y desplegar
+    runs-on: windows-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar MSBuild
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Restaurar paquetes NuGet
+        working-directory: 01-CODIGO-FUENTE
+        run: msbuild AURA.NET.sln /t:Restore /p:Configuration=Release
+
+      - name: Compilar solución en Release
+        working-directory: 01-CODIGO-FUENTE
+        run: msbuild AURA.NET.sln /p:Configuration=Release /p:Platform="Any CPU" /m
+
+      # Publica solo AURA.Presentacion con la transformación Web.Release.config
+      # (connectionStrings vacío, AuraProduccion=1, debug=false, customErrors=On)
+      - name: Publicar sitio web
+        working-directory: 01-CODIGO-FUENTE
+        run: >
+          msbuild AURA.Presentacion\AURA.Presentacion.csproj
+          /p:Configuration=Release
+          /p:DeployOnBuild=true
+          /p:DeployDefaultTarget=WebPublish
+          /p:WebPublishMethod=FileSystem
+          /p:publishUrl="${{ github.workspace }}\publish\"
+          /p:DeleteExistingFiles=True
+
+      - name: Verificar paquete publicado
+        shell: pwsh
+        run: |
+          $requeridos = @(
+            "publish\Web.config",
+            "publish\Global.asax",
+            "publish\bin\AURA.Presentacion.dll",
+            "publish\bin\AURA.Datos.dll",
+            "publish\bin\AURA.Negocio.dll",
+            "publish\bin\AURA.Entidades.dll",
+            "publish\Views\Cuenta\Login.cshtml",
+            "publish\Scripts\mis-unidades.js"
+          )
+          foreach ($ruta in $requeridos) {
+            if (-not (Test-Path $ruta)) { throw "Falta archivo en el paquete: $ruta" }
+          }
+          $config = Get-Content "publish\Web.config" -Raw
+          if ($config -match "LocalDB") { throw "El Web.config publicado conserva la cadena LocalDB de desarrollo" }
+          if ($config -notmatch 'key="AuraProduccion"\s+value="1"') { throw "El Web.config publicado no tiene AuraProduccion=1" }
+          Write-Host "Paquete verificado: $((Get-ChildItem publish -Recurse -File).Count) archivos"
+
+      - name: Comprobar secretos de MonsterASP
+        id: secretos
+        shell: pwsh
+        env:
+          WEBSITE_NAME: ${{ secrets.WEBSITE_NAME }}
+          SERVER_COMPUTER_NAME: ${{ secrets.SERVER_COMPUTER_NAME }}
+          SERVER_USERNAME: ${{ secrets.SERVER_USERNAME }}
+          SERVER_PASSWORD: ${{ secrets.SERVER_PASSWORD }}
+        run: |
+          if ($env:WEBSITE_NAME -and $env:SERVER_COMPUTER_NAME -and $env:SERVER_USERNAME -and $env:SERVER_PASSWORD) {
+            "ready=true" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
+            Write-Host "Secretos Web Deploy presentes."
+          } else {
+            "ready=false" | Out-File -FilePath $env:GITHUB_OUTPUT -Append -Encoding utf8
+            Write-Warning "Faltan secretos (WEBSITE_NAME, SERVER_COMPUTER_NAME, SERVER_USERNAME, SERVER_PASSWORD). Se omite el despliegue."
+          }
+
+      - name: Desplegar en MonsterASP.NET (Web Deploy)
+        if: steps.secretos.outputs.ready == 'true'
+        uses: rasmusbuchholdt/simply-web-deploy@2.2.0
+        with:
+          website-name: ${{ secrets.WEBSITE_NAME }}
+          server-computer-name: ${{ secrets.SERVER_COMPUTER_NAME }}
+          server-username: ${{ secrets.SERVER_USERNAME }}
+          server-password: ${{ secrets.SERVER_PASSWORD }}
+          source-path: '\publish\'
+          target-delete: 'false'
+          skip-directory-paths: '\App_Data'
